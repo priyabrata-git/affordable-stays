@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Affordable Stays — shared by Uttam Mukherjee</title>
+<meta name="description" content="178 affordable stays across India shared by Facebook creator Uttam Mukherjee — government bungalows, youth hostels, forest rest houses and budget hotels. Explore feed and price-pill map.">
+<style>/* Leaflet 1.9.4 (BSD-2-Clause) inlined */
+__LEAFLET_CSS__</style>
+<style>
+:root{
+  --ink:#14100C; --paper:#FAF7F2; --accent:#B93A14; --accent-text:#A93410; --on-accent:#FFF7F0;
+  --text:#1C1712; --text-2:rgb(28 23 18/.70); --text-3:rgb(28 23 18/.56); --hairline:rgb(28 23 18/.11);
+  --warn-bg:rgb(217 164 65/.20); --warn-text:#6E4500;
+  --glass-bg:rgb(250 247 242/.82); --glass-border:rgb(255 255 255/.55);
+  --sheen:linear-gradient(180deg,rgb(255 255 255/.20),rgb(255 255 255/.05) 34%,rgb(255 255 255/0) 62%);
+  --rim:inset 1px 0 0 rgb(255 255 255/.14),inset -1px 0 0 rgb(255 255 255/.14),inset 0 -1px 0 rgb(255 255 255/.22);
+  --btn-sheen:linear-gradient(180deg,rgb(255 255 255/.24),rgb(255 255 255/.05) 46%,rgb(0 0 0/.06));
+  --inner:rgb(255 255 255/.60); --solid:rgb(250 247 242/.94); --card:#FFFDF9; --feed-bg:#F3EDE3;
+  --ease-out:cubic-bezier(0.23,1,0.32,1); --ease-in-out:cubic-bezier(0.77,0,0.175,1); --ease-drawer:cubic-bezier(0.32,0.72,0,1);
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --text:#F5EFE7; --text-2:rgb(245 239 231/.74); --text-3:rgb(245 239 231/.58); --hairline:rgb(245 239 231/.14);
+  --accent:#C2410C; --accent-text:#FF9A70;
+  --glass-bg:rgb(26 21 17/.78); --glass-border:rgb(255 255 255/.14);
+  --sheen:linear-gradient(180deg,rgb(255 255 255/.10),rgb(255 255 255/.03) 34%,rgb(255 255 255/0) 62%);
+  --rim:inset 1px 0 0 rgb(255 255 255/.07),inset -1px 0 0 rgb(255 255 255/.07),inset 0 -1px 0 rgb(255 255 255/.10);
+  --btn-sheen:linear-gradient(180deg,rgb(255 255 255/.18),rgb(255 255 255/.04) 46%,rgb(0 0 0/.10));
+  --inner:rgb(255 255 255/.07); --solid:rgb(30 24 19/.95); --card:#211A14; --feed-bg:#100D0A;
+  --warn-bg:rgb(217 164 65/.16); --warn-text:#F2C879;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-optical-sizing:auto;color:var(--text);background:var(--feed-bg);overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:var(--accent-text)}
+:focus-visible{outline:2.5px solid var(--accent-text);outline-offset:2px;border-radius:8px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#map{position:fixed;inset:0;height:100dvh;z-index:0;background:#E8E2D6}
+:root[data-theme="dark"] #map{background:#14100C}
+.leaflet-container{font:inherit}
+.leaflet-control-attribution{background:rgb(250 247 242/.85)!important;color:rgb(28 23 18/.68);font-size:10px;padding:2px 6px;border-radius:8px}
+.leaflet-control-attribution a{color:inherit}
+:root[data-theme="dark"] .leaflet-control-attribution{background:rgb(20 16 12/.85)!important;color:rgb(245 239 231/.66)}
+.leaflet-bottom.leaflet-left{bottom:calc(78px + env(safe-area-inset-bottom));left:8px;white-space:nowrap}
+@media(min-width:720px){.leaflet-bottom.leaflet-left{bottom:10px}}
+/* liquid glass — backdrop-filter on at most 3 simultaneous surfaces:
+   search bar, floating toggle, sheet. Everything else is solid. */
+.glass{background-color:var(--glass-bg);background-image:var(--sheen);-webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);border:1px solid var(--glass-border);box-shadow:0 18px 44px rgb(20 16 12/.24),0 4px 12px rgb(20 16 12/.13),inset 0 1px 0 rgb(255 255 255/.55),var(--rim);transition:background-color 240ms ease,color 240ms ease}
+:root[data-theme="dark"] .glass{box-shadow:0 18px 44px rgb(0 0 0/.48),0 4px 12px rgb(0 0 0/.32),inset 0 1px 0 rgb(255 255 255/.16),var(--rim)}
+@supports not (backdrop-filter:blur(1px)){.glass{--glass-bg:rgb(250 247 242/.97)}:root[data-theme="dark"] .glass{--glass-bg:rgb(26 21 17/.97)}}
+@media(prefers-reduced-transparency:reduce){.glass{-webkit-backdrop-filter:none;backdrop-filter:none;--glass-bg:rgb(250 247 242/.97)}:root[data-theme="dark"] .glass{--glass-bg:rgb(26 21 17/.97)}}
+@media(prefers-contrast:more){.glass{border-color:var(--text-2)}}
+.solid{background-color:var(--solid);background-image:var(--sheen);border:1px solid var(--glass-border);box-shadow:0 8px 24px rgb(20 16 12/.18),inset 0 1px 0 rgb(255 255 255/.45)}
+
+/* top cluster */
+#topbar{position:fixed;z-index:600;top:calc(12px + env(safe-area-inset-top));left:12px;right:12px;display:flex;flex-direction:column;gap:8px;pointer-events:none}
+#topbar>*{pointer-events:auto}
+@media(min-width:900px){#topbar{left:50%;transform:translateX(-50%);width:min(760px,calc(100vw - 32px))}}
+.searchrow{display:flex;gap:8px;align-items:center}
+.searchbar{flex:1;display:flex;align-items:center;gap:8px;height:52px;border-radius:999px;padding:0 6px 0 16px;min-width:0}
+.searchbar svg{flex:none;color:var(--text-2)}
+.searchbar input{flex:1;min-width:0;border:0;background:transparent;color:var(--text);font-size:16px;outline:none;height:100%}
+.searchbar input::placeholder{color:var(--text-3)}
+#clearSearch{display:none;width:44px;height:44px;border-radius:50%;font-size:20px;color:var(--text-2);flex:none}
+#clearSearch.show{display:block}
+.iconbtn{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;flex:none;transition:transform 120ms var(--ease-out)}
+.iconbtn:active{transform:scale(.92)}
+#chips{display:flex;gap:5px;overflow-x:auto;padding:2px;scrollbar-width:none}
+#chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:44px;padding:0 10px;border-radius:999px;font-size:12px;font-weight:650;letter-spacing:.01em;display:inline-flex;align-items:center;gap:4px;background-color:var(--solid);background-image:var(--sheen);border:1px solid var(--glass-border);box-shadow:0 6px 18px rgb(20 16 12/.16),inset 0 1px 0 rgb(255 255 255/.5);transition:transform 120ms var(--ease-out),background-color 160ms ease,color 160ms ease}
+.chip:active{transform:scale(.96)}
+.chip.active{background-color:var(--accent);background-image:var(--btn-sheen);color:var(--on-accent);border-color:transparent}
+.chip .chev{opacity:.65;font-size:10px}
+
+/* markers — Airbnb price pills + zoom-aware clusters */
+.mk{position:relative;width:96px;height:44px;display:grid;place-items:center;transition:transform 180ms var(--ease-out)}
+.mk:active{transform:scale(.94)}
+.mk .pill{display:inline-flex;align-items:center;justify-content:center;background:#fff;color:#17130F;font-size:13.5px;font-weight:750;letter-spacing:-.01em;padding:7px 12px;border-radius:999px;box-shadow:0 2px 9px rgb(0 0 0/.30),0 0 0 1px rgb(23 19 15/.07);white-space:nowrap;line-height:1.25;transition:background-color 160ms ease,color 160ms ease,transform 180ms var(--ease-out)}
+:root[data-theme="dark"] .mk .pill{background:#2C251D;color:#F5EFE7;box-shadow:0 2px 9px rgb(0 0 0/.55),0 0 0 1px rgb(255 255 255/.16)}
+.mk .pill.dot{width:26px;height:16px;padding:0;font-size:0;color:transparent}
+.mk .pill.cluster{flex-direction:column;gap:0;font-size:12.5px;padding:5px 13px;line-height:1.15}
+.mk .pill.cluster small{font-size:10px;font-weight:650;opacity:.66}
+.mk .pill.cluster.badge{width:46px;height:46px;border-radius:50%;padding:0;font-size:15px;font-weight:800;background:var(--accent);color:var(--on-accent)}
+.mk .pill.cluster b{color:var(--accent-text)}
+:root[data-theme="dark"] .mk .pill.cluster b{color:#FF9A70}
+.mk.selected .pill{background:#17130F;color:#FFF7F0;transform:scale(1.12)}
+:root[data-theme="dark"] .mk.selected .pill{background:#FAF7F2;color:#17130F}
+.mk.selected .pill.cluster b{color:#FFB08A}
+:root[data-theme="dark"] .mk.selected .pill.cluster b{color:#B93A14}
+.mk.selected .pill.dot{width:auto;height:auto;padding:7px 12px;font-size:12.5px}
+@media(hover:hover) and (pointer:fine){.mk:hover .pill{transform:scale(1.07)}.mk.selected:hover .pill{transform:scale(1.16)}}
+.mk.enter{animation:mkin 240ms var(--ease-out) both}
+@keyframes mkin{from{opacity:0;transform:scale(.7) translateY(5px)}to{opacity:1;transform:scale(1) translateY(0)}}
+.leaflet-marker-icon{cursor:pointer}
+.leaflet-marker-icon:focus{outline:none}
+.leaflet-marker-icon:focus-visible .mk .pill{outline:3px solid var(--accent);outline-offset:2px}
+
+/* floating Feed/Map toggle + locate */
+#bottomnav{position:fixed;z-index:600;left:50%;transform:translateX(-50%);bottom:max(12px,env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:6px;width:min(348px,calc(100vw - 24px));padding:4px 6px 4px 18px;border-radius:999px;height:56px;transition:opacity 240ms ease,transform 320ms var(--ease-drawer)}
+#countlabel{font-size:15px;font-weight:750;letter-spacing:-.01em;white-space:nowrap}
+#segwrap{position:relative;display:flex;flex:none}
+#bottomnav.hidden{opacity:0;pointer-events:none;transform:translateX(-50%) translateY(16px)}
+#bottomnav button{position:relative;min-width:82px;height:48px;border-radius:999px;font-size:15px;font-weight:650;color:var(--text-2);transition:color 200ms ease;z-index:1}
+#bottomnav button.active{color:var(--on-accent)}
+#navpill{position:absolute;top:0;left:0;width:82px;height:48px;border-radius:999px;background-color:var(--accent);background-image:var(--btn-sheen);transition:transform 240ms var(--ease-in-out)}
+#locate{position:fixed;z-index:600;right:12px;bottom:calc(122px + env(safe-area-inset-bottom));width:48px;height:48px;transition:opacity 200ms ease}
+#locate.hidden{opacity:0;pointer-events:none}
+#toast{position:fixed;z-index:900;left:50%;bottom:calc(126px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(12px);opacity:0;pointer-events:none;padding:11px 18px;border-radius:999px;font-size:14px;font-weight:550;max-width:88vw;text-align:center;transition:opacity 240ms var(--ease-out),transform 240ms var(--ease-out)}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* explore feed */
+#feedview{position:fixed;z-index:550;inset:0;background:var(--feed-bg);overflow-y:auto;-webkit-overflow-scrolling:touch;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity 280ms var(--ease-out),transform 320ms var(--ease-drawer),visibility 0s 320ms}
+#feedview.open{opacity:1;visibility:visible;transform:none;transition:opacity 280ms var(--ease-out),transform 320ms var(--ease-drawer)}
+#feedscroll{max-width:1180px;margin:0 auto;padding:calc(122px + env(safe-area-inset-top)) 14px calc(96px + env(safe-area-inset-bottom))}
+#feedhead{padding:2px 4px 14px}
+#feedhead h1{margin:0;font-size:27px;font-weight:800;letter-spacing:-.025em;line-height:1.12}
+#feedhead .sub{margin:6px 0 0;font-size:13.5px;line-height:1.5;color:var(--text-2);font-weight:550;max-width:560px}
+#feedhead .sub b{color:var(--text)}
+#cards{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:640px){#cards{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){#cards{grid-template-columns:1fr 1fr 1fr}}
+.card{display:flex;flex-direction:column;text-align:left;width:100%;padding:0;border-radius:24px;background:var(--card);border:1px solid var(--hairline);overflow:hidden;box-shadow:0 10px 28px rgb(20 16 12/.10);transition:transform 140ms var(--ease-out)}
+.card:active{transform:scale(.985)}
+.card.selected{outline:2.5px solid var(--accent);outline-offset:-2.5px}
+.card .media{position:relative;aspect-ratio:16/9.4;overflow:hidden;display:grid;place-items:center;color:#FFF7F0;flex:none}
+.card .media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.card .media .bigicon{width:74px;height:74px;opacity:.9;filter:drop-shadow(0 6px 16px rgb(0 0 0/.35))}
+.card .media .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgb(0 0 0/.16),transparent 34%,transparent 55%,rgb(0 0 0/.52))}
+.card .placebig{position:absolute;left:14px;bottom:11px;right:14px;font-size:19px;font-weight:800;letter-spacing:-.02em;color:#FFF7F0;text-shadow:0 2px 10px rgb(0 0 0/.5);line-height:1.15}
+.card .media:has(.nophoto) .placebig{right:146px}
+.card .nophoto{position:absolute;right:12px;bottom:12px;font-size:10.5px;font-weight:650;background:rgb(20 16 12/.58);color:#FFF7F0;padding:4px 9px;border-radius:999px}
+.card .typeoverlay{position:absolute;left:12px;top:12px;font-size:11px;font-weight:700;letter-spacing:.02em;background:rgb(20 16 12/.55);color:#FFF7F0;padding:5px 10px;border-radius:999px}
+.card .pricepill{position:absolute;right:12px;top:12px;background:#fff;color:#17130F;font-size:13px;font-weight:800;padding:6px 11px;border-radius:999px;box-shadow:0 3px 10px rgb(0 0 0/.3);line-height:1.2;text-align:right}
+.card .pricepill small{display:block;font-size:10px;font-weight:650;color:rgb(23 19 15/.62)}
+.card .pricepill.none{font-size:11.5px;font-weight:700;color:rgb(23 19 15/.66)}
+.card .body{padding:13px 15px 15px;display:flex;flex-direction:column;gap:3px;flex:1}
+.card h3{margin:0;font-size:16.5px;font-weight:700;letter-spacing:-.012em;line-height:1.28}
+.card .meta{font-size:13px;color:var(--text-2);font-weight:550;line-height:1.45}
+.card .row{display:flex;align-items:baseline;gap:9px;margin-top:7px;flex-wrap:wrap}
+.card .price{font-size:16.5px;font-weight:800}
+.card .price small{font-size:12px;color:var(--text-2);font-weight:600}
+.card .noprice{font-size:13px;color:var(--text-3);font-weight:600}
+.card .pop{margin-left:auto;font-size:12.5px;font-weight:650;color:var(--text-2);white-space:nowrap}
+.card .pop.none{color:var(--text-3);font-weight:550}
+.feeddivider{grid-column:1/-1;display:flex;align-items:center;gap:12px;margin:8px 2px 0;font-size:12.5px;font-weight:650;color:var(--text-2);line-height:1.4}
+.feeddivider::before,.feeddivider::after{content:"";height:1px;background:var(--hairline);flex:1}
+#feedfoot{padding:22px 6px 4px;font-size:12px;line-height:1.65;color:var(--text-2);font-weight:550}
+
+/* empty state */
+#empty{position:fixed;z-index:560;left:50%;top:54%;transform:translate(-50%,-50%);width:min(320px,88vw);border-radius:24px;padding:26px 22px;text-align:center;display:none}
+#empty.show{display:block}
+#empty h2{margin:0 0 6px;font-size:17px;font-weight:650}
+#empty p{margin:0 0 16px;font-size:14px;color:var(--text-2);line-height:1.45}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:0 20px;border-radius:999px;font-size:15px;font-weight:650;text-decoration:none;transition:transform 120ms var(--ease-out);text-align:center}
+.btn:active{transform:scale(.96)}
+.btn.primary{background-color:var(--accent);background-image:var(--btn-sheen);color:var(--on-accent)}
+.btn.ghost{background:var(--inner);border:1px solid var(--hairline);color:var(--text)}
+
+/* sheets: peek height keeps CTA pinned & visible; body always scrollable */
+.sheet{position:fixed;z-index:700;left:0;right:0;bottom:0;border-radius:28px 28px 0 0;display:flex;flex-direction:column;transform:translateY(105%);visibility:hidden;transition:transform 340ms var(--ease-drawer),height 340ms var(--ease-drawer),visibility 0s 340ms;will-change:transform}
+.sheet.open{visibility:visible;transform:translateY(0);transition:transform 340ms var(--ease-drawer),height 340ms var(--ease-drawer)}
+.sheet.dragging{transition:none}
+#sheet{height:min(57dvh,560px)}
+#sheet.full{height:92dvh}
+#filtersheet,#clustersheet{height:auto;max-height:84dvh;z-index:800}
+.grabzone{flex:none;padding:10px 0 4px;cursor:grab;touch-action:none}
+.grabber{width:38px;height:5px;border-radius:99px;background:rgb(140 140 140/.55);margin:0 auto}
+.sheetclose{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;background:var(--solid);border:1px solid var(--hairline);font-size:19px;display:grid;place-items:center;z-index:4;transition:transform 120ms var(--ease-out)}
+.sheetclose:active{transform:scale(.92)}
+.sheetbody{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:4px 18px 14px;flex:1;min-height:0;overscroll-behavior:contain}
+.ctabar{flex:none;padding:8px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--hairline)}
+.ctabar .verify{font-size:11.5px;font-weight:600;color:var(--text-2);text-align:center;margin:0 0 8px}
+.ctarow{display:flex;gap:8px}
+.ctarow .btn{flex:1;min-width:0;min-height:54px;flex-direction:column;gap:0;line-height:1.25;padding:7px 12px}
+.ctarow .btn small{font-size:11.5px;font-weight:600;opacity:.82;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.hero{height:118px;border-radius:20px;overflow:hidden;position:relative;display:grid;place-items:center;color:#FFF7F0;touch-action:none;cursor:grab;flex:none}
+.hero img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.hero svg{width:56px;height:56px;opacity:.92}
+.hero .herolabel{position:absolute;left:12px;bottom:10px;font-size:12px;font-weight:650;background:rgb(20 16 12/.58);color:#FFF7F0;padding:4px 10px;border-radius:999px}
+.sheet h2.title{margin:13px 0 2px;font-size:20px;line-height:1.2;font-weight:750;letter-spacing:-.02em;padding-right:42px;outline:none}
+.placeline{font-size:14px;color:var(--text-2);font-weight:550;line-height:1.45}
+.pinwarn{display:flex;gap:8px;align-items:flex-start;background:var(--warn-bg);color:var(--warn-text);border-radius:14px;padding:10px 12px;font-size:13px;line-height:1.45;font-weight:600;margin-top:10px}
+.priceline{display:flex;align-items:baseline;gap:8px;margin:10px 0 2px;flex-wrap:wrap}
+.priceline .big{font-size:20px;font-weight:800}
+.priceline .basis{font-size:13px;color:var(--text-2);font-weight:550}
+.stated{font-size:13.5px;color:var(--text-2);line-height:1.5;margin:2px 0 0}
+.section{margin-top:18px}
+.section h3{margin:0 0 8px;font-size:13px;font-weight:750;letter-spacing:.04em;text-transform:uppercase;color:var(--text-3)}
+.section p{margin:0;font-size:14.5px;line-height:1.55}
+.kv{display:flex;flex-direction:column;gap:8px}
+.kv .item{background:var(--inner);border:1px solid var(--hairline);border-radius:16px;padding:11px 14px;font-size:14px;line-height:1.5}
+.kv .item b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--text-3);margin-bottom:2px}
+.warnbox{background:var(--warn-bg);color:var(--warn-text);border-radius:16px;padding:12px 14px;font-size:14px;line-height:1.5;font-weight:550;margin-top:14px}
+.scorebar{height:8px;border-radius:99px;background:rgb(140 120 95/.25);overflow:hidden;margin:8px 0 6px}
+.scorebar i{display:block;height:100%;border-radius:99px;background:var(--accent)}
+.sourcelist{margin:6px 0 0;padding:0;list-style:none;font-size:13.5px;line-height:1.9;color:var(--text-2)}
+.attrib{margin-top:20px;font-size:12px;line-height:1.65;color:var(--text-2);font-weight:550;border-top:1px solid var(--hairline);padding-top:14px}
+.linkrow{display:flex;flex-direction:column;gap:8px}
+.linkrow a,.linkrow button{display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 14px;border-radius:14px;background:var(--inner);border:1px solid var(--hairline);color:var(--text);text-decoration:none;font-size:14.5px;font-weight:550;width:100%;text-align:left}
+.linkrow a span,.linkrow button span{color:var(--text-3)}
+
+/* filter + cluster sheets */
+#filtertitle,#clustertitle{margin:2px 0 4px;font-size:18px;font-weight:750;letter-spacing:-.01em;padding-right:42px}
+.sheetsub{margin:0 0 12px;font-size:13px;color:var(--text-2);font-weight:550;line-height:1.45}
+.optlist{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;padding:8px 16px;border-radius:16px;background:var(--inner);border:1px solid var(--hairline);font-size:15px;font-weight:550;text-align:left;transition:transform 120ms var(--ease-out);width:100%}
+.opt:active{transform:scale(.98)}
+.opt .count{color:var(--text-3);font-size:13px;font-weight:650;flex:none}
+.opt .sub{display:block;font-size:12.5px;color:var(--text-2);font-weight:550;margin-top:1px}
+.opt.sel{outline:2px solid var(--accent);outline-offset:-2px;font-weight:650}
+.opt .tick{color:var(--accent-text);font-weight:800}
+.filterfoot{display:flex;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--hairline);flex:none}
+.filterfoot .btn{flex:1}
+
+/* desktop */
+@media(min-width:900px){
+  .sheet{left:auto;right:16px;bottom:16px;width:min(440px,calc(100vw - 32px));border-radius:28px}
+  #sheet{height:auto;max-height:calc(100dvh - 32px)}
+  #sheet.full{height:auto;max-height:calc(100dvh - 32px)}
+  #filtersheet,#clustersheet{top:128px;bottom:auto;max-height:calc(100dvh - 150px)}
+  #locate{bottom:28px;right:16px}
+  .leaflet-bottom.leaflet-left{bottom:10px}
+}
+/* landscape phones */
+@media(max-height:500px) and (orientation:landscape){
+  #topbar{flex-direction:row;align-items:flex-start}
+  #chips{flex:1;padding-top:8px}
+  .searchbar{height:48px}.iconbtn{width:48px;height:48px}
+  #feedscroll{padding-top:calc(76px + env(safe-area-inset-top))}
+  .card .media{aspect-ratio:16/7}
+  #sheet{height:88dvh}
+  #sheet.full{height:96dvh}
+  .hero{height:72px}
+  #intro svg{height:44dvh!important}
+  #intro h2{font-size:19px}
+}
+</style>
+</head>
+<body>
+<div id="map" role="application" aria-label="Map of affordable stays with price pills"></div>
+
+<section id="feedview" aria-label="Explore feed of stays">
+  <div id="feedscroll">
+    <div id="feedhead">
+      <h1>Explore affordable stays</h1>
+      <p class="sub" id="feedsub"></p>
+    </div>
+    <div id="cards"></div>
+    <div id="feedfoot"></div>
+  </div>
+</section>
+
+<div id="intro" role="dialog" aria-label="Cinematic map of India showing where the stays are. Choose a region or explore the feed.">
+  <svg id="indiasvg" aria-hidden="true"></svg>
+  <h2>Affordable stays across India</h2>
+  <p><span id="introcount">211</span> affordable stays — tap a region to fly there</p>
+  <div id="regions" role="group" aria-label="Jump to a region"></div>
+  <button id="introExplore">Explore the feed →</button>
+  <span class="skip">Intro plays once per visit</span>
+</div>
+<h1 class="sr-only">Affordable stays shared by Uttam Mukherjee</h1>
+
+<header id="topbar">
+  <div class="searchrow">
+    <form class="searchbar glass" role="search" id="searchform">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      <label class="sr-only" for="search">Search stays, places, districts</label>
+      <input id="search" type="text" inputmode="search" placeholder="Search 178 affordable stays…" autocomplete="off" enterkeyhint="search">
+      <button type="button" id="clearSearch" aria-label="Clear search">×</button>
+    </form>
+    <button class="iconbtn solid" id="themebtn" aria-label="Switch to day mode"></button>
+  </div>
+  <nav id="chips" aria-label="Filters"></nav>
+</header>
+
+<button class="iconbtn solid" id="locate" aria-label="Show my location">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="7.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+</button>
+
+<nav id="bottomnav" class="glass" aria-label="View toggle">
+  <span id="countlabel" aria-live="polite">Stays</span>
+  <span id="segwrap" role="group" aria-label="Feed or map">
+    <span id="navpill"></span>
+    <button id="navFeed" aria-pressed="true">Feed</button>
+    <button id="navMap" aria-pressed="false">Map</button>
+  </span>
+</nav>
+
+<div id="empty" class="solid" role="status">
+  <h2>No stays match</h2>
+  <p>Try a different state, type or price range.</p>
+  <button class="btn primary" id="emptyClear">Clear filters</button>
+</div>
+
+<section id="sheet" class="sheet glass" role="dialog" aria-modal="false" aria-label="Stay details">
+  <div class="grabzone" id="grabzone"><div class="grabber"></div></div>
+  <button class="sheetclose" id="sheetclose" aria-label="Close details">×</button>
+  <div class="sheetbody" id="sheetbody"></div>
+  <div class="ctabar" id="ctabar"></div>
+</section>
+
+<section id="filtersheet" class="sheet glass" role="dialog" aria-modal="false" aria-label="Filter options">
+  <div class="grabzone" id="filtergrab"><div class="grabber"></div></div>
+  <button class="sheetclose" id="filterclose" aria-label="Close filters">×</button>
+  <div class="sheetbody">
+    <h2 id="filtertitle"></h2>
+    <p class="sheetsub" id="filtersub"></p>
+    <div class="optlist" id="optlist"></div>
+  </div>
+  <div class="filterfoot">
+    <button class="btn ghost" id="filterClear">Clear all</button>
+    <button class="btn primary" id="filterDone">Show stays</button>
+  </div>
+</section>
+
+<section id="clustersheet" class="sheet glass" role="dialog" aria-modal="false" aria-label="Stays at this spot">
+  <div class="grabzone" id="clustergrab"><div class="grabber"></div></div>
+  <button class="sheetclose" id="clusterclose" aria-label="Close stay list">×</button>
+  <div class="sheetbody">
+    <h2 id="clustertitle"></h2>
+    <p class="sheetsub" id="clustersub"></p>
+    <div class="optlist" id="clusterlist"></div>
+  </div>
+</section>
+
+<div id="toast" class="solid" role="status"></div>
+
+<style>
+/* cinematic intro — always dark premium, accurate DataMeet outline */
+#intro{position:fixed;inset:0;z-index:1200;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:18px 14px calc(20px + env(safe-area-inset-bottom));
+  background:radial-gradient(120% 90% at 50% 26%,#2E2118 0%,#17120E 55%,#0B0806 100%);color:#F5EFE7;
+  transition:opacity 520ms var(--ease-out),transform 520ms var(--ease-out)}
+#intro.done{opacity:0;transform:scale(1.06);pointer-events:none}
+#intro svg{height:min(36dvh,520px);width:auto;max-width:94vw;overflow:visible;filter:drop-shadow(0 0 18px rgb(240 96 47/.28))}
+#intro .land{fill:rgb(240 96 47/.13);stroke:#FF7A45;stroke-width:1.7;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;fill-opacity:0}
+#intro.play .land{animation:drawland 1150ms var(--ease-in-out) forwards,fillland 800ms ease 650ms forwards}
+@keyframes drawland{to{stroke-dashoffset:0}}
+@keyframes fillland{to{fill-opacity:1}}
+#intro .dot{fill:#F5EFE7;stroke:#17120E;stroke-width:1;transform-box:fill-box;transform-origin:center;transform:scale(0);opacity:0}
+#intro .dot.priced{fill:#FF7A45}
+#intro .dot.halo{fill:rgb(255 122 69/.22);stroke:none}
+#intro.play .dot{animation:popdot 460ms cubic-bezier(.34,1.56,.64,1) forwards}
+@keyframes popdot{to{transform:scale(1);opacity:1}}
+#intro h2{margin:6px 10px 0;font-size:23px;font-weight:800;letter-spacing:-.025em;text-align:center;opacity:0;transform:translateY(9px)}
+#intro p{margin:0 10px;font-size:13.5px;color:rgb(245 239 231/.74);font-weight:550;text-align:center;opacity:0;transform:translateY(9px)}
+#intro.play h2{animation:risein 520ms var(--ease-out) 780ms forwards}
+#intro.play p{animation:risein 520ms var(--ease-out) 900ms forwards}
+@keyframes risein{to{opacity:1;transform:translateY(0)}}
+#regions{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;max-width:560px;margin-top:8px;opacity:0;transform:translateY(9px);pointer-events:none}
+#intro.ready #regions{opacity:1;transform:none;pointer-events:auto;transition:opacity 420ms var(--ease-out),transform 420ms var(--ease-out)}
+.regionbtn{min-height:44px;padding:0 15px;border-radius:999px;background:rgb(245 239 231/.10);border:1px solid rgb(245 239 231/.26);color:#F5EFE7;font-size:13.5px;font-weight:700;box-shadow:inset 0 1px 0 rgb(255 255 255/.18);transition:transform 120ms var(--ease-out),background-color 160ms ease}
+.regionbtn:active{transform:scale(.95);background:rgb(255 122 69/.32)}
+.regionbtn small{color:#FFB08A;font-weight:750;margin-left:5px}
+#introExplore{margin-top:4px;min-height:48px;padding:0 22px;border-radius:999px;background:#C2410C;background-image:var(--btn-sheen);color:#FFF7F0;font-size:15px;font-weight:750;opacity:0;pointer-events:none;transform:translateY(9px)}
+#intro.ready #introExplore{opacity:1;pointer-events:auto;transform:none;transition:opacity 420ms var(--ease-out) 90ms,transform 420ms var(--ease-out) 90ms}
+#introExplore:active{transform:scale(.96)}
+#intro .skip{position:absolute;bottom:max(10px,env(safe-area-inset-bottom));font-size:11.5px;color:rgb(245 239 231/.5);font-weight:600;letter-spacing:.02em}
+@media(max-height:780px){#intro svg{height:30dvh}#intro h2{font-size:20px}.regionbtn{min-height:40px;padding:0 12px;font-size:12.5px}#introExplore{min-height:44px}}
+@media(prefers-reduced-motion:reduce){
+  #intro{display:none}
+  .mk.enter{animation:none}
+  .chip:active,.btn:active,.card:active,.iconbtn:active,.mk:active,.regionbtn:active{transform:none}
+  .sheet,#feedview,#navpill{transition-duration:160ms}
+}
+</style>
+<script>/* Leaflet 1.9.4 (BSD-2-Clause) inlined — no CDN dependency */
+__LEAFLET_JS__</script>
+<script>
+"use strict";
+const STAYS = __DATA__;
+/* India outline rings [lng,lat]: DataMeet india-composite.geojson — official
+   Survey of India depiction incl. disputed territories (CC0), simplified. */
+const INDIA_RINGS = __INDIA__;
+const FB_PROFILE = "https://www.facebook.com/uttamrocksthenet";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inr = n => "₹" + Number(n).toLocaleString("en-IN");
+const buzz = ms => { try { if (navigator.vibrate) navigator.vibrate(ms); } catch(e){} };
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const desktopMQ = matchMedia("(min-width: 900px)");
+
+/* ---- honesty patches on enriched data (Goldfish must-fixes) ---- */
+for (const s of STAYS){
+  if (s.name === "Murshidabad Bhavan"){
+    s.geo_confidence = "candidate"; s.place = "Rajarhat, Kolkata (candidate match)";
+    s.district = "Kolkata";
+    s.geo_note = "The post didn't state the town. This pin is a similarly named Murshidabad Bhawan in Rajarhat, Kolkata — a candidate match, please verify before going.";
+  }
+  if (s.name === "Malda Bhavan"){
+    s.geo_confidence = "candidate"; s.place = "Salt Lake, Kolkata (candidate match)";
+    s.district = "Kolkata";
+    s.geo_note = "The post didn't state the town. Official Panchayat Tourism lists a Malda Bhavan in KB Block, Sector 3, Salt Lake, Kolkata — a candidate match, please verify the pin before going.";
+  }
+  if (/Thekkady/.test(s.name) && s.price_min_inr === 375){
+    /* ₹375 is the govt-staff rate; general public pays ₹900 — never
+       present the staff rate as the public price. */
+    s.price_min_inr = 900; s.price_max_inr = 900;
+    s.price_basis = "per night, general public (₹375 govt-staff rate also stated)";
+  }
+}
+const placeLine = s => [s.place, s.district ? s.district + " district" : null,
+  stateShort(s.state), typeMeta(s.type_normalized).label].filter(Boolean).join(" · ");
+const shortPlace = s => [s.place, stateShort(s.state)].filter(Boolean).join(", ");
+function priceNote(s){
+  if (s.price_min_inr == null) return "";
+  const b = (s.price_basis || "").toLowerCase();
+  if (/dorm/.test(b)) return "dorm bed";
+  if (/general public/.test(b)) return "general rate";
+  if (/shared/.test(b)) return "shared rate";
+  if (/portal/.test(b)) return "portal rate";
+  return "";
+}
+
+/* ---------- type visuals (placeholders, never a wrong photo) ---------- */
+const TYPE_META = {
+  "PWD bungalow":            {label:"PWD Bungalow",        grad:"linear-gradient(140deg,#9A7A52,#5E4A30)", icon:'<path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/>'},
+  "guest house":             {label:"Guest House",         grad:"linear-gradient(140deg,#B98A5E,#7A5636)", icon:'<path d="M3 11 12 4l9 7M6 9.5V20h12V9.5M10 20v-5h4v5"/>'},
+  "government tourist lodge":{label:"Govt Tourist Lodge",  grad:"linear-gradient(140deg,#8F8A5E,#55522F)", icon:'<path d="M4 21V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13M2 21h20M9 10h2M13 10h2M9 14h2M13 14h2M10 21v-3h4v3"/>'},
+  "forest rest house":       {label:"Forest Rest House",   grad:"linear-gradient(140deg,#6E8F5E,#3E5636)", icon:'<path d="M12 3 6 12h3l-4 6h14l-4-6h3zM12 18v3"/>'},
+  "hotel":                   {label:"Hotel",               grad:"linear-gradient(140deg,#AA7052,#6E4230)", icon:'<path d="M5 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M3 21h18M17 9h2a2 2 0 0 1 2 2v10M8 7h2M12 7h2M8 11h2M12 11h2M10 21v-4h2v4"/>'},
+  "youth hostel":            {label:"Youth Hostel",        grad:"linear-gradient(140deg,#C28E5C,#845A33)", icon:'<path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6M3 18h18M3 21v-3M21 21v-3M6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/>'},
+  "holiday home":            {label:"Holiday Home",        grad:"linear-gradient(140deg,#B99B6B,#7E653E)", icon:'<path d="M4 20 12 5l8 15M7.5 14h9M12 5v15"/>'},
+  "district bhavan":         {label:"District Bhavan",     grad:"linear-gradient(140deg,#8C7A64,#52463A)", icon:'<path d="M3 21h18M4 18h16M6 18v-8M10 18v-8M14 18v-8M18 18v-8M3 10l9-6 9 6z"/>'},
+  "lodge":                   {label:"Lodge",               grad:"linear-gradient(140deg,#A8875F,#6B4F31)", icon:'<path d="M4 20V9l8-5 8 5v11M9 20v-5h6v5"/>'},
+  "mission guest house":     {label:"Mission Guest House", grad:"linear-gradient(140deg,#C9A86A,#8A6D3B)", icon:'<path d="M12 3v4M10 5h4M5 21V11l7-4 7 4v10M3 21h18M10 21v-4h4v4"/>'},
+  "resort":                  {label:"Resort",              grad:"linear-gradient(140deg,#7E9C7B,#49604A)", icon:'<path d="M12 21c0-6 1-10 4-14M12 21c0-5-1-8-4-11M16 7c2-2 5-2 6-1-1 2-3 3-6 1zM8 10C6 8 3 8 2 9c1 2 3 3 6 1z"/>'}
+};
+const typeMeta = t => TYPE_META[t] || {label:t, grad:"linear-gradient(140deg,#9A7A52,#5E4A30)", icon:'<path d="M3 11 12 4l9 7M6 9.5V20h12V9.5"/>'};
+const typeIcon = (t, cls) => `<svg class="${cls||""}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${typeMeta(t).icon}</svg>`;
+function stateShort(s){ return s.startsWith("West Bengal /") ? "WB / Jharkhand border" : s; }
+
+/* ---------- state + filtering ---------- */
+const state = {query:"", state:null, types:new Set(), price:null, sort:"popular",
+  selectedId:null, view:"feed"};
+const PRICE_RANGES = [
+  {id:"le500", label:"From ≤ ₹500", test:p => p != null && p <= 500},
+  {id:"501-1000", label:"From ₹501–1,000", test:p => p != null && p > 500 && p <= 1000},
+  {id:"1001-1500", label:"From ₹1,001–1,500", test:p => p != null && p > 1000 && p <= 1500},
+  {id:"gt1500", label:"From ₹1,500+", test:p => p != null && p > 1500},
+  {id:"none", label:"Price not stated", test:p => p == null}
+];
+const SORTS = [
+  {id:"popular", label:"Most popular", chip:"⇅ Sort",
+   sub:"Rated stays first; stays with no rating data are grouped at the end, not ranked as unpopular."},
+  {id:"price-asc", label:"Price: low to high", chip:"⇅ ₹ low", sub:"By starting (“from”) price; price-not-stated stays last."},
+  {id:"price-desc", label:"Price: high to low", chip:"⇅ ₹ high", sub:"By starting (“from”) price; price-not-stated stays last."},
+  {id:"name", label:"Name A–Z", chip:"⇅ A–Z", sub:"Alphabetical by stay name."}
+];
+const norm = s => (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function passes(s, exclude){
+  const q = norm(state.query.trim());
+  if (exclude !== "state" && state.state && s.state !== state.state) return false;
+  if (exclude !== "type" && state.types.size && !state.types.has(s.type_normalized)) return false;
+  if (exclude !== "price" && state.price &&
+      !PRICE_RANGES.find(r=>r.id===state.price).test(s.price_min_inr)) return false;
+  if (q && !norm([s.name,s.place,s.district,s.state,s.type_normalized].join(" ")).includes(q)) return false;
+  return true;
+}
+function filtered(){
+  const out = STAYS.filter(s => passes(s));
+  const byPop = (a,b) =>
+    (a.popularity.score_missing_data - b.popularity.score_missing_data) ||
+    (b.popularity.score - a.popularity.score) || a.name.localeCompare(b.name);
+  if (state.sort === "popular") out.sort(byPop);
+  else if (state.sort === "price-asc") out.sort((a,b) => (a.price_min_inr ?? 1e9) - (b.price_min_inr ?? 1e9) || byPop(a,b));
+  else if (state.sort === "price-desc") out.sort((a,b) => (b.price_min_inr ?? -1) - (a.price_min_inr ?? -1) || byPop(a,b));
+  else out.sort((a,b) => a.name.localeCompare(b.name));
+  return out;
+}
+const anyFilter = () => state.query || state.state || state.types.size || state.price;
+
+/* ---------- map + clustering ---------- */
+const map = L.map("map", {zoomControl:false, attributionControl:true, worldCopyJump:true});
+map.attributionControl.setPrefix(false);
+map.attributionControl.setPosition("bottomleft");
+/* No API key anywhere: Leaflet is inlined, tiles are keyless OSM/CARTO.
+   OSM standard tiles are primary (most reliable); if a provider's tiles
+   fail repeatedly (blocked CDN/network), fall through to the next. */
+const tileProviders = [
+  {url:"https://tile.openstreetmap.org/{z}/{x}/{y}.png", subdomains:"abc",
+   attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'},
+  {url:"https://{s}.basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png", subdomains:"abcd",
+   attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors © <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>'},
+  {url:"https://{s}.tile.openstreetmap.de/{z}/{x}/{y}.png", subdomains:"abc",
+   attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'}
+];
+let tiles = null, tileProviderIdx = 0, tileTheme = "dark";
+function setTiles(theme){
+  tileTheme = theme;
+  if (tiles) map.removeLayer(tiles);
+  const p = tileProviders[tileProviderIdx];
+  let errors = 0, loaded = 0;
+  tiles = L.tileLayer(p.url, {maxZoom:19, subdomains:p.subdomains,
+    attribution:p.attribution}).addTo(map);
+  tiles.on("tileload", ()=>{ loaded++; });
+  tiles.on("tileerror", ()=>{
+    errors++;
+    if (errors >= 6 && loaded === 0){
+      if (tileProviderIdx < tileProviders.length - 1){
+        tileProviderIdx++; setTiles(tileTheme);
+      } else if (typeof toast === "function"){
+        toast("Map tiles could not load — check connection and reopen the map");
+      }
+    }
+  });
+  /* simple clean basemap (user feedback): pale, muted, Google/Airbnb-like.
+     Day: desaturate + lighten OSM. Dark: soft invert, no glow/heavy filter. */
+  const pane = map.getPane("tilePane");
+  if (pane) pane.style.filter = theme === "dark"
+    ? "invert(0.9) hue-rotate(180deg) saturate(0.35) brightness(0.95) contrast(0.9)"
+    : "saturate(0.45) brightness(1.07) contrast(0.94)";
+}
+const allBounds = L.latLngBounds(STAYS.map(s=>[s.lat,s.lng]));
+map.fitBounds(allBounds.pad(0.06));
+const markerLayer = L.layerGroup().addTo(map);
+let clusterGroups = [];   /* [{stays:[...], marker}] */
+let lastTrigger = null;   /* element to refocus when sheet closes */
+
+function pillHTML(s){
+  const priced = s.price_min_inr != null;
+  return `<span class="pill${priced?"":" dot"}">${priced ? inr(s.price_min_inr) : ""}</span>`;
+}
+function stayAria(s){
+  const note = priceNote(s);
+  return `${s.name}, ${shortPlace(s)}${s.price_min_inr!=null
+    ? `, from ${inr(s.price_min_inr)}${note ? " " + note : ""}` : ", price not stated"}. Activate for details.`;
+}
+function renderMarkers(list){
+  const ae = document.activeElement;
+  const focusedStays = ae?.classList?.contains("leaflet-marker-icon") ? ae.querySelector(".mk")?.dataset.stays : null;
+  markerLayer.clearLayers();
+  clusterGroups = [];
+  if (!list.length) return;
+  const zoom = map.getZoom();
+  /* greedy screen-space clustering: pills are ~64×34, so group anything
+     whose pill would overlap the group's seed pill. Identical
+     coordinates always group, at every zoom. */
+  const R = zoom < 7 ? 34 : zoom < 10 ? 64 : 88;
+  const pts = list.map(s => ({s, p: map.project([s.lat,s.lng], zoom)}))
+    .sort((a,b) => (b.s.popularity.score - a.s.popularity.score));
+  const groups = [];
+  for (const item of pts){
+    let g = groups.find(g => Math.abs(g.seed.x - item.p.x) < R && Math.abs(g.seed.y - item.p.y) < 48);
+    if (!g){ g = {seed:item.p, stays:[]}; groups.push(g); }
+    g.stays.push(item.s);
+  }
+  for (const g of groups){
+    const stays = g.stays;
+    const lat = stays.reduce((a,s)=>a+s.lat,0)/stays.length;
+    const lng = stays.reduce((a,s)=>a+s.lng,0)/stays.length;
+    const selected = stays.some(s=>s.id===state.selectedId);
+    let html, aria;
+    if (stays.length === 1){
+      html = pillHTML(stays[0]); aria = stayAria(stays[0]);
+    } else {
+      const priced = stays.filter(s=>s.price_min_inr!=null);
+      const min = priced.length ? Math.min(...priced.map(s=>s.price_min_inr)) : null;
+      html = zoom < 7
+        ? `<span class="pill cluster badge">${stays.length}</span>`
+        : `<span class="pill cluster"><b>${stays.length} stays</b>${min!=null?`<small>from ${inr(min)}</small>`:""}</span>`;
+      const near = stays[0].place ? stays[0].place.split("(")[0].trim() : stateShort(stays[0].state);
+      aria = `${stays.length} stays near ${near}${min!=null?`, from ${inr(min)}`:""}. Activate to ${canZoomGroup(stays) ? "zoom in" : "list them"}.`;
+    }
+    const icon = L.divIcon({className:"", iconSize:[96,44], iconAnchor:[48,22],
+      html:`<div class="mk${selected?" selected":""}" data-stays="${stays.map(s=>s.id).join(" ")}">${html}</div>`});
+    const m = L.marker([lat,lng], {icon, keyboard:false,
+      zIndexOffset: selected ? 1000 : stays.length});
+    m.on("add", () => {
+      const el = m.getElement(); if (!el) return;
+      el.setAttribute("tabindex","0"); el.setAttribute("role","button");
+      el.setAttribute("aria-label", aria);
+      el.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " "){
+          e.preventDefault(); e.stopPropagation();
+          lastTrigger = el; activateGroup(stays);
+        }
+      });
+      el.addEventListener("pointerdown", () => { lastTrigger = el; });
+    });
+    m.on("click", () => { activateGroup(stays); });
+    m.addTo(markerLayer);
+    clusterGroups.push({stays, marker:m});
+  }
+  if (focusedStays){
+    const first = focusedStays.split(" ")[0];
+    document.querySelector(`.mk[data-stays~="${first}"]`)
+      ?.closest(".leaflet-marker-icon")?.focus({preventScroll:true});
+  }
+}
+function canZoomGroup(stays){
+  if (map.getZoom() >= 14) return false;
+  const b = L.latLngBounds(stays.map(s=>[s.lat,s.lng]));
+  if (b.getNorth() - b.getSouth() <= 0.0004 && b.getEast() - b.getWest() <= 0.0004) return false;
+  return map.getBoundsZoom(b.pad(0.35)) > map.getZoom() + 0.4;
+}
+function activateGroup(stays){
+  buzz(8);
+  if (stays.length === 1){ selectStay(stays[0].id, {pan:true}); return; }
+  if (canZoomGroup(stays)){
+    const b = L.latLngBounds(stays.map(s=>[s.lat,s.lng]));
+    if (reducedMotion) map.fitBounds(b.pad(0.35), {maxZoom:14});
+    else map.flyToBounds(b.pad(0.35), {duration:0.65, maxZoom:14});
+  } else openCluster(stays);
+}
+let moveTimer;
+map.on("moveend zoomend", () => {
+  clearTimeout(moveTimer);
+  moveTimer = setTimeout(() => renderMarkers(filtered()), 90);
+});
+map.on("click", () => { requestCloseSheet(); requestCloseFilters(); requestCloseCluster(); });
+
+function reframe(list){
+  if (!list.length) return;
+  if (list.length === 1){
+    const s = list[0];
+    if (reducedMotion) map.setView([s.lat,s.lng], 12);
+    else map.flyTo([s.lat,s.lng], 12, {duration:0.7});
+    return;
+  }
+  const b = L.latLngBounds(list.map(s=>[s.lat,s.lng]));
+  const opts = {paddingTopLeft:[24,150], paddingBottomRight:[24,96], maxZoom:12};
+  if (reducedMotion) map.fitBounds(b, opts);
+  else map.flyToBounds(b, {...opts, duration:0.75});
+}
+
+/* ---------- chips ---------- */
+function renderChips(){
+  const chip = (id,label,active) =>
+    `<button class="chip${active?" active":""}" data-chip="${id}" aria-haspopup="${id==="all"?"false":"dialog"}">${esc(label)}${id==="all"?"":' <span class="chev">▾</span>'}</button>`;
+  $("#chips").innerHTML =
+    chip("all","All",!anyFilter()) +
+    chip("state", state.state ? stateShort(state.state) : "State", !!state.state) +
+    chip("type", state.types.size ? (state.types.size===1 ? typeMeta([...state.types][0]).label : state.types.size+" types") : "Type", state.types.size>0) +
+    chip("price", state.price ? PRICE_RANGES.find(r=>r.id===state.price).label : "From ₹", !!state.price) +
+    chip("sort", SORTS.find(s=>s.id===state.sort).chip, state.sort!=="popular");
+  $("#chips").querySelectorAll("[data-chip]").forEach(b=>b.addEventListener("click",()=>{
+    buzz(8);
+    if (b.dataset.chip==="all") clearFilters(true);
+    else openFilters(b.dataset.chip);
+  }));
+}
+
+/* ---------- explore feed ---------- */
+function bestRating(s){
+  if (s.popularity.google_rating) return s.popularity.google_rating.toFixed(1);
+  const src = (s.popularity.sources||[]).find(x=>/^\d\.\d/.test(x.value||""));
+  return src ? src.value.slice(0,3) : null;
+}
+const ATTRIB = `Stay details collected from <a href="${FB_PROFILE}" target="_blank" rel="noopener"><b>Uttam Mukherjee's Facebook profile</b></a> — ${STAYS.length} stays from his posts and holiday-home directories (Digha, Darjeeling, Puri, Kamarhati), Jul–Dec 2026, plus all WBFDC forest lodges from wbfdc.net. Coverage is his recent posts plus those directories, not his full history, so some stays he shared may be missing; a few directory listings were cropped in the source. Directory tariffs and booking phones are as published — <b>verify by calling before booking</b>, prices change. Google Maps details are labelled by source. Pins marked approximate are at locality level, not the exact building. India outline: DataMeet composite boundary (Survey of India depiction), CC0. Map © OpenStreetMap contributors © CARTO.`;
+function cardHTML(s){
+  const note = priceNote(s);
+  const media = s.image_local
+    ? `<img src="${esc(s.image_local)}" alt="" loading="lazy" decoding="async">`
+    : `${typeIcon(s.type_normalized,"bigicon")}<span class="nophoto">Photo not available here</span>`;
+  const pill = s.price_min_inr != null
+    ? `<span class="pricepill">from ${inr(s.price_min_inr)}${note?`<small>${esc(note)}</small>`:""}</span>`
+    : `<span class="pricepill none">Price not stated</span>`;
+  const price = s.price_min_inr != null
+    ? `<span class="price">from ${inr(s.price_min_inr)} <small>${esc([note, /night/.test((s.price_basis||"").toLowerCase()) ? "/ night" : ""].filter(Boolean).join(" "))}</small></span>`
+    : `<span class="noprice">Price not stated in post</span>`;
+  const rating = bestRating(s);
+  const pop = s.popularity.score_missing_data
+    ? `<span class="pop none">Rating not available</span>`
+    : `<span class="pop">${rating?`★ ${rating} · `:""}Popularity ${s.popularity.score}/100</span>`;
+  const placeBig = (s.place || stateShort(s.state)).split("(")[0].trim();
+  return `<button class="card${state.selectedId===s.id?" selected":""}" data-id="${s.id}" aria-label="${esc(stayAria(s))}">
+    <span class="media" style="background:${typeMeta(s.type_normalized).grad}">${media}
+      <span class="shade"></span>
+      <span class="typeoverlay">${esc(typeMeta(s.type_normalized).label)}</span>${pill}
+      <span class="placebig">${esc(placeBig)}</span>
+    </span>
+    <span class="body">
+      <h3>${esc(s.name)}</h3>
+      <span class="meta">${esc([s.place, s.district ? s.district+" district" : null, stateShort(s.state)].filter(Boolean).join(" · "))}</span>
+      <span class="row">${price}${pop}</span>
+    </span></button>`;
+}
+function renderFeed(list){
+  let html = "", dividerDone = false;
+  for (const s of list){
+    if (state.sort === "popular" && s.popularity.score_missing_data && !dividerDone){
+      html += `<div class="feeddivider">No rating data found for these yet — listed A–Z, not ranked as unpopular</div>`;
+      dividerDone = true;
+    }
+    html += cardHTML(s);
+  }
+  $("#cards").innerHTML = html;
+  $("#cards").querySelectorAll(".card").forEach(el=>el.addEventListener("click",()=>{
+    buzz(8); lastTrigger = el; selectStay(el.dataset.id, {});
+  }));
+  $("#feedsub").innerHTML =
+    `<b>${list.length} of ${STAYS.length} stays</b> · Uttam Mukherjee + WBFDC · ` +
+    `Prices are as shared in his posts — <b>verify before booking</b>.`;
+  $("#feedfoot").innerHTML = ATTRIB;
+  $("#countlabel").textContent = `${list.length} stay${list.length===1?"":"s"}`;
+}
+
+/* ---------- render all ---------- */
+function render(reframeCamera){
+  const list = filtered();
+  renderChips(); renderMarkers(list); renderFeed(list);
+  $("#empty").classList.toggle("show", list.length===0);
+  $("#filterDone").textContent = `Show ${list.length} stay${list.length===1?"":"s"}`;
+  if (state.selectedId && !list.some(s=>s.id===state.selectedId)) closeSheetUI();
+  if (reframeCamera) reframe(list);
+  return list;
+}
+function clearFilters(reframeCamera){
+  state.query=""; state.state=null; state.types.clear(); state.price=null;
+  $("#search").value=""; $("#clearSearch").classList.remove("show");
+  render(reframeCamera);
+}
+$("#emptyClear").addEventListener("click",()=>{ buzz(10); clearFilters(true); });
+
+/* search — single custom clear button (input is type=text, no native ×) */
+let searchTimer;
+$("#search").addEventListener("input",e=>{
+  $("#clearSearch").classList.toggle("show", !!e.target.value);
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(()=>{ state.query=e.target.value; render(true); },260);
+});
+$("#searchform").addEventListener("submit",e=>{ e.preventDefault(); $("#search").blur(); });
+$("#clearSearch").addEventListener("click",()=>{
+  state.query=""; $("#search").value=""; $("#clearSearch").classList.remove("show");
+  render(true); $("#search").focus();
+});
+
+/* ---------- view toggle + history ---------- */
+let suppressPop = false;
+function pushUI(ui, extra){ history.pushState({staysUI:ui, ...extra}, "", location.pathname + location.search + (extra?.hash||"")); }
+function setView(v, push=true){
+  if (state.view === v && !push) { /* still sync UI below */ }
+  const changed = state.view !== v;
+  state.view = v;
+  $("#feedview").classList.toggle("open", v==="feed");
+  $("#locate").classList.toggle("hidden", v!=="map");
+  $("#navFeed").classList.toggle("active", v==="feed");
+  $("#navMap").classList.toggle("active", v==="map");
+  $("#navFeed").setAttribute("aria-pressed", v==="feed");
+  $("#navMap").setAttribute("aria-pressed", v==="map");
+  $("#navpill").style.transform = v==="map" ? "translateX(82px)" : "translateX(0)";
+  if (v==="map") setTimeout(()=>{ map.invalidateSize(); renderMarkers(filtered()); }, 60);
+  if (push && changed) pushUI("view", {view:v});
+}
+$("#navFeed").addEventListener("click",()=>{ buzz(8); setView("feed"); });
+$("#navMap").addEventListener("click",()=>{ buzz(8); setView("map"); });
+
+/* ---------- filter sheet (contextual counts) ---------- */
+let filterKind = null;
+function openFilters(kind){
+  const reopening = $("#filtersheet").classList.contains("open");
+  filterKind = kind;
+  const titles = {state:"State", type:"Stay type",
+    price:"Starting price", sort:"Sort by"};
+  const subs = {
+    state:"Counts reflect your other filters.",
+    type:"Pick any number. Counts reflect your other filters.",
+    price:"“From” = the lowest price stated in the post (dorm bed where that's the cheapest). Counts reflect your other filters.",
+    sort:"Popularity uses ratings and video mentions where found."};
+  $("#filtertitle").textContent = titles[kind];
+  $("#filtersub").textContent = subs[kind];
+  const base = STAYS.filter(s => passes(s, kind));
+  const countOf = fn => base.filter(fn).length;
+  let opts = [];
+  if (kind === "state"){
+    opts = [{v:"", label:"All states", count:base.length, sel:!state.state}];
+    [...new Set(STAYS.map(s=>s.state))]
+      .map(v => ({v, n:countOf(s=>s.state===v)}))
+      .sort((a,b)=>b.n-a.n)
+      .forEach(({v,n}) => opts.push({v, label:stateShort(v), count:n, sel:state.state===v}));
+  } else if (kind === "type"){
+    [...new Set(STAYS.map(s=>s.type_normalized))]
+      .map(v => ({v, n:countOf(s=>s.type_normalized===v)}))
+      .sort((a,b)=>b.n-a.n)
+      .forEach(({v,n}) => opts.push({v, label:typeMeta(v).label, count:n, sel:state.types.has(v)}));
+  } else if (kind === "price"){
+    opts = [{v:"", label:"Any starting price", count:base.length, sel:!state.price}];
+    PRICE_RANGES.forEach(r => opts.push({v:r.id, label:r.label,
+      count:countOf(s=>r.test(s.price_min_inr)), sel:state.price===r.id}));
+  } else {
+    SORTS.forEach(s => opts.push({v:s.id, label:s.label, sub:s.sub, sel:state.sort===s.id}));
+  }
+  $("#optlist").innerHTML = opts.map(o =>
+    `<button class="opt${o.sel?" sel":""}" data-v="${esc(o.v)}" aria-pressed="${o.sel}">
+       <span>${esc(o.label)}${o.sel?' <span class="tick">✓</span>':""}${o.sub?`<span class="sub">${esc(o.sub)}</span>`:""}</span>
+       ${o.count!=null?`<span class="count">${o.count}</span>`:""}</button>`).join("");
+  $("#optlist").querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>{
+    buzz(8); const v = b.dataset.v;
+    if (kind === "state") state.state = v || null;
+    else if (kind === "type") state.types.has(v) ? state.types.delete(v) : state.types.add(v);
+    else if (kind === "price") state.price = v || null;
+    else state.sort = v;
+    render(kind !== "sort");           /* filtering reframes the camera */
+    openFilters(kind);                  /* refresh contextual counts */
+    if (kind !== "type") setTimeout(requestCloseFilters, 200);
+  }));
+  if (!reopening){ showSheet($("#filtersheet")); pushUI("filter"); }
+}
+function closeFiltersUI(){ hideSheet($("#filtersheet")); }
+function requestCloseFilters(){
+  if (!$("#filtersheet").classList.contains("open")) return;
+  if (history.state?.staysUI === "filter") history.back(); else closeFiltersUI();
+}
+$("#filterclose").addEventListener("click", requestCloseFilters);
+$("#filterDone").addEventListener("click",()=>{ buzz(10); requestCloseFilters(); });
+$("#filterClear").addEventListener("click",()=>{ buzz(10); clearFilters(true); openFilters(filterKind); });
+
+/* ---------- cluster list popover ---------- */
+function openCluster(stays){
+  const near = stays[0].place ? stays[0].place.split("(")[0].trim() : stateShort(stays[0].state);
+  $("#clustertitle").textContent = `${stays.length} stays near ${near}`;
+  $("#clustersub").textContent = "These stays share (almost) the same spot on the map — pick one:";
+  const sorted = [...stays].sort((a,b)=>(a.price_min_inr??1e9)-(b.price_min_inr??1e9) || a.name.localeCompare(b.name));
+  $("#clusterlist").innerHTML = sorted.map(s => {
+    const note = priceNote(s);
+    return `<button class="opt" data-id="${s.id}">
+      <span>${esc(s.name)}<span class="sub">${esc(shortPlace(s))} · ${esc(typeMeta(s.type_normalized).label)}</span></span>
+      <span class="count">${s.price_min_inr!=null ? "from "+inr(s.price_min_inr)+(note?" "+note:"") : "Price not stated"}</span>
+    </button>`; }).join("");
+  $("#clusterlist").querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>{
+    buzz(8); lastTrigger = b;
+    /* replace the cluster history entry with the detail sheet entry */
+    closeClusterUI();
+    selectStay(b.dataset.id, {pan:true, replaceHistory:true});
+  }));
+  showSheet($("#clustersheet")); pushUI("cluster");
+  $("#clustertitle").setAttribute("tabindex","-1"); $("#clustertitle").focus({preventScroll:true});
+}
+function closeClusterUI(){ hideSheet($("#clustersheet")); }
+function requestCloseCluster(){
+  if (!$("#clustersheet").classList.contains("open")) return;
+  if (history.state?.staysUI === "cluster") history.back(); else closeClusterUI();
+}
+$("#clusterclose").addEventListener("click", requestCloseCluster);
+
+/* ---------- sheet show/hide + drag (header & hero) ---------- */
+function showSheet(el){
+  el.classList.remove("full");
+  el.classList.add("open");
+  el.style.transform = "";
+}
+function hideSheet(el){ el.classList.remove("open","full"); el.style.transform = ""; }
+function makeDraggable(el, zones, onDismiss){
+  let startY=0, dy=0, dragging=false, wasFull=false;
+  const down = e => {
+    if (desktopMQ.matches || e.target.closest("button,a")) return;
+    dragging = true; startY = e.clientY; dy = 0;
+    wasFull = el.classList.contains("full");
+    el.classList.add("dragging");
+    e.currentTarget.setPointerCapture?.(e.pointerId);
+  };
+  const move = e => {
+    if (!dragging) return;
+    dy = e.clientY - startY;
+    if (dy > 0) el.style.transform = `translateY(${dy}px)`;
+    else if (!wasFull && dy < -50) el.classList.add("full");
+  };
+  const up = () => {
+    if (!dragging) return; dragging = false;
+    el.classList.remove("dragging"); el.style.transform = "";
+    if (dy > 110){
+      buzz(12);
+      if (wasFull) el.classList.remove("full");
+      else onDismiss();
+    } else if (dy < -50) el.classList.add("full");
+    dy = 0;
+  };
+  zones.forEach(z => {
+    z.addEventListener("pointerdown", down);
+    z.addEventListener("pointermove", move);
+    z.addEventListener("pointerup", up);
+    z.addEventListener("pointercancel", up);
+  });
+}
+makeDraggable($("#sheet"), [$("#grabzone")], () => requestCloseSheet());
+makeDraggable($("#filtersheet"), [$("#filtergrab")], () => requestCloseFilters());
+makeDraggable($("#clustersheet"), [$("#clustergrab")], () => requestCloseCluster());
+/* hero drag is wired after each render (element is recreated) */
+function wireHeroDrag(){
+  const hero = $("#sheetbody .hero");
+  if (hero) makeDraggable($("#sheet"), [hero], () => requestCloseSheet());
+}
+
+/* ---------- detail sheet ---------- */
+function phonesOf(s){
+  const out = [];
+  const add = (raw, label, kind) => { if (!raw) return;
+    String(raw).split(/[,;/]/).map(x=>x.trim()).filter(Boolean).forEach(p=>{
+      const base = p.replace(/ext\.?\s*\d+/i,"").replace(/(\d)-\d{1,2}\s*$/,"$1");
+      const digits = base.replace(/[^\d+]/g,"");
+      if (digits.replace(/\D/g,"").length >= 8 && !out.some(o=>o.digits===digits))
+        out.push({display:p, digits, label, kind});
+    }); };
+  if (s.official_contact) add(s.official_contact.phone,
+    s.official_contact.label || "Official contact", "official");
+  add(s.phone_published_in_post, "Phone published in Uttam's post", "post");
+  if (s.gmaps) add(s.gmaps.phone, "Phone on Google Maps", "gmaps");
+  return out;
+}
+function callLabel(phone){
+  if (phone.kind === "post") return "Call number from post";
+  if (phone.kind === "gmaps") return "Call number on Google Maps";
+  const l = (phone.label || "").toLowerCase();
+  if (/booking|toll-free|office|municipality|portal|query/.test(l)) return "Call official booking line";
+  if (/desk|property|complex contact|project contact|official website|lodge \+/.test(l)) return "Call property";
+  return "Call official contact";
+}
+function pinWarning(s){
+  if (s.geo_confidence === "candidate")
+    return `<div class="pinwarn" role="note">⚠ Candidate pin — the post didn't state the town, so this location is a best match, not confirmed. Verify the exact spot before travelling.</div>`;
+  if (s.geo_confidence === "locality" || s.geo_confidence === "approx")
+    return `<div class="pinwarn" role="note">⚠ Approximate pin (${s.geo_confidence === "locality" ? "locality" : "area"} level, not the exact building). Confirm the exact spot before travelling.</div>`;
+  return "";
+}
+function sheetHTML(s){
+  const hero = s.image_local
+    ? `<img src="${esc(s.image_local)}" alt="Photo of ${esc(s.name)}">`
+    : `${typeIcon(s.type_normalized)}<span class="herolabel">${esc(typeMeta(s.type_normalized).label)} · photo not available here</span>`;
+  const note = priceNote(s);
+  const price = s.price_min_inr != null
+    ? `<div class="priceline"><span class="big">from ${inr(s.price_min_inr)}${s.price_max_inr&&s.price_max_inr!==s.price_min_inr?" – "+inr(s.price_max_inr):""}</span><span class="basis">${esc(s.price_basis||"")}${note&&!(s.price_basis||"").toLowerCase().includes(note)?" · "+esc(note):""}</span></div>`
+    : `<div class="priceline"><span class="big" style="font-size:16px">Price not stated in post</span></div>`;
+  const stated = s.price_as_stated ? `<p class="stated">As stated: ${esc(s.price_as_stated)}</p>` : "";
+  const pop = s.popularity;
+  const popHTML = pop.score_missing_data
+    ? `<p>Not enough data yet — no rating or video footprint found for this stay. That is common for government bungalows and does not mean it is unpopular.</p>`
+    : `<p><b>Popularity score ${pop.score}/100</b>${pop.google_rating?` · Google ★ ${pop.google_rating.toFixed(1)} (${Number(pop.google_reviews).toLocaleString("en-IN")} reviews)`:""}${pop.youtube_mentions?` · ${pop.youtube_mentions} YouTube video found`:""}</p>
+       <div class="scorebar"><i style="width:${pop.score}%"></i></div>
+       <ul class="sourcelist">${(pop.sources||[]).map(x=>`<li>${esc(x.source)}: ${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.value)}</a>`:esc(x.value)}</li>`).join("")}</ul>`;
+  const geo = s.geo_confidence === "exact"
+    ? `Pin matched to this property. ${esc(s.geo_note||"")}`
+    : `<b>${s.geo_confidence === "candidate" ? "Candidate location" : "Approximate location"}</b> — ${esc(s.geo_note||"pin is at locality level, not the exact building.")}`;
+  const phones = phonesOf(s);
+  const official = s.official_contact?.website;
+  const contactItems = [
+    ...phones.map(p=>`<div class="item"><b>${esc(p.label)}</b><a href="tel:${esc(p.digits)}">${esc(p.display)}</a></div>`),
+    official?`<div class="item"><b>${esc(s.official_contact.label||"Official booking / contact")}</b><a href="${esc(official)}" target="_blank" rel="noopener">${esc(official.replace(/^https?:\/\//,"").replace(/\/$/,""))} ↗</a></div>`:""
+  ].filter(Boolean).join("");
+  const posts = (s.post_urls_all||[s.post_url_primary]).filter(Boolean);
+  return `
+  <div class="hero" style="background:${typeMeta(s.type_normalized).grad}">${hero}</div>
+  <h2 class="title" tabindex="-1">${esc(s.name)}</h2>
+  <div class="placeline">${esc(placeLine(s))}</div>
+  ${pinWarning(s)}
+  ${price}${stated}
+  ${s.enrichment_note?`<div class="warnbox" role="alert">⚠ ${esc(s.enrichment_note.replace(/ - do not link it as official without verification\.?$/,""))} — verify any booking site carefully before paying.</div>`:""}
+  ${s.details?`<div class="section"><h3>Details from the post</h3><p>${esc(s.details)}</p></div>`:""}
+  <div class="section"><h3>Popularity</h3>${popHTML}</div>
+  ${contactItems?`<div class="section"><h3>Contact</h3><div class="kv">${contactItems}</div></div>`:""}
+  <div class="section"><h3>Location</h3><p>${geo}</p>
+    ${s.gmaps?`<p class="stated">On Google Maps as <b>${esc(s.gmaps.name_on_maps||s.name)}</b>${s.gmaps.rating?` · ★ ${Number(s.gmaps.rating).toFixed(1)}${s.gmaps.reviews?` (${Number(s.gmaps.reviews).toLocaleString("en-IN")} reviews)`:""}`:""}${s.gmaps.address?` · ${esc(s.gmaps.address)}`:""}</p>`:`<p class="stated">Checked on Google Maps — not found as a separate listing. The link below searches Google Maps by this stay's name.</p>`}
+    <div class="linkrow" style="margin-top:10px">
+      <a href="${esc(gmapsURL(s))}" target="_blank" rel="noopener">View ${esc(s.name)} on Google Maps<span>↗</span></a>
+      <button type="button" id="showOnMap">Show on map<span>›</span></button>
+    </div></div>
+  <div class="section"><h3>Source</h3><div class="linkrow">
+    ${posts.map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">View Uttam's Facebook post${posts.length>1?" "+(i+1):""}<span>↗</span></a>`).join("")}
+    <a href="${FB_PROFILE}" target="_blank" rel="noopener">Uttam Mukherjee on Facebook<span>↗</span></a>
+  </div>
+  ${s.post_date_latest?`<p class="stated" style="margin-top:8px">Latest post found: ${esc(s.post_date_latest)}</p>`:""}
+  ${s.image_source?`<p class="stated">Photo: ${esc(s.image_source.note)}</p>`:""}</div>
+  <div class="attrib">${ATTRIB}</div>`;
+}
+function gmapsURL(s){
+  if (s.gmaps && s.gmaps.url && /google\.[a-z.]+\/maps\/(search|place)/.test(s.gmaps.url)) return s.gmaps.url;
+  const q = encodeURIComponent([s.name, (s.place||"").split("(")[0].trim(), s.state].filter(Boolean).join(", "));
+  return `https://www.google.com/maps/search/?api=1&query=${q}`;
+}
+function ctaHTML(s){
+  const phones = phonesOf(s);
+  const dirs = gmapsURL(s);
+  const approx = s.geo_confidence !== "exact";
+  const isWbfdc = /wbfdc\.net\/renderingForm/.test(s.booking_url||"");
+  const primary = s.booking_url
+    ? `<a class="btn primary" href="${esc(s.booking_url)}" target="_blank" ${isWbfdc?`data-wbfdc-book="1"`:`rel="noopener"`}>Book hotel<small>${esc(s.booking_label||"official booking site")}</small></a>`
+    : phones.length
+    ? `<a class="btn primary" href="tel:${esc(phones[0].digits)}">${esc(callLabel(phones[0]))}<small>${esc(phones[0].display)}</small></a>`
+    : `<a class="btn primary" href="${dirs}" target="_blank" rel="noopener">View on Google Maps<small>${esc(s.name)}</small></a>`;
+  const secondary = (s.booking_url || phones.length)
+    ? `<a class="btn ghost" href="${dirs}" target="_blank" rel="noopener">View on Google Maps<small>${esc(s.name)}</small></a>`
+    : `<a class="btn ghost" href="${esc(s.post_url_primary||FB_PROFILE)}" target="_blank" rel="noopener">Facebook post<small>by Uttam Mukherjee</small></a>`;
+  return `<p class="verify">Prices as shared in the post — verify price &amp; availability before booking.</p>
+    <div class="ctarow">${primary}${secondary}</div>`;
+}
+/* WBFDC Check Availability (renderingForm?...&categoryId=N) pre-selects the
+   property, but WBFDC 500s a cold direct hit with no session cookie; that
+   error response itself sets JSESSIONID and a retry lands on Check
+   Availability. Warm the session when a WBFDC sheet opens, and re-navigate
+   the opened tab once shortly after the tap as a fallback. */
+let wbfdcWarmed = false;
+function warmWbfdcSession(s){
+  if (wbfdcWarmed || !/wbfdc\.net\/renderingForm/.test(s.booking_url||"")) return;
+  wbfdcWarmed = true;
+  const f = document.createElement("iframe");
+  f.src = "https://www.wbfdc.net/welcome?mid=355";
+  f.setAttribute("aria-hidden","true"); f.tabIndex = -1;
+  f.style.cssText = "position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;border:0";
+  document.body.appendChild(f);
+  setTimeout(()=>f.remove(), 15000);
+}
+document.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest("[data-wbfdc-book]");
+  if (!a) return;
+  e.preventDefault();
+  const url = a.href;
+  const win = window.open(url, "_blank");
+  if (!win) { location.href = url; return; }
+  setTimeout(() => { try { if (!win.closed) win.location.href = url; } catch(_){} }, 2200);
+});
+function selectStay(id, {pan=false, fly=false, replaceHistory=false}={}){
+  const s = STAYS.find(x=>x.id===id); if (!s) return;
+  const wasOpen = $("#sheet").classList.contains("open");
+  state.selectedId = id;
+  renderMarkers(filtered()); renderFeed(filtered());
+  const sheet = $("#sheet");
+  $("#sheetbody").innerHTML = sheetHTML(s);
+  $("#ctabar").innerHTML = ctaHTML(s);
+  warmWbfdcSession(s);
+  sheet.setAttribute("aria-label", s.name);
+  $("#sheetbody").scrollTop = 0;
+  showSheet(sheet);
+  wireHeroDrag();
+  $("#bottomnav").classList.add("hidden");
+  if (replaceHistory || wasOpen)
+    history.replaceState({staysUI:"sheet", id}, "", "#stay="+id);
+  else pushUI("sheet", {id, hash:"#stay="+id});
+  const zoom = Math.max(map.getZoom(), fly ? 12 : 11);
+  if (reducedMotion) map.setView([s.lat,s.lng], zoom);
+  else if (fly || state.view === "map")
+    map.flyTo([s.lat,s.lng], zoom, {duration:0.65});
+  else map.setView([s.lat,s.lng], zoom);
+  $("#sheetbody .title").focus({preventScroll:true});
+  const showBtn = $("#showOnMap");
+  if (showBtn) showBtn.addEventListener("click", () => {
+    buzz(8); setView("map");
+    if (!reducedMotion) map.flyTo([s.lat,s.lng], Math.max(map.getZoom(),12), {duration:0.65});
+  });
+}
+function closeSheetUI(){
+  const sheet = $("#sheet");
+  if (!sheet.classList.contains("open")) return;
+  const id = state.selectedId;
+  const wasCard = lastTrigger?.classList?.contains("card");
+  hideSheet(sheet);
+  state.selectedId = null;
+  $("#bottomnav").classList.remove("hidden");
+  renderMarkers(filtered()); renderFeed(filtered());
+  /* markers/cards are re-created on render, so refocus the equivalent element */
+  const target = (lastTrigger && document.contains(lastTrigger)) ? lastTrigger
+    : wasCard ? document.querySelector(`.card[data-id="${id}"]`)
+    : document.querySelector(`.mk[data-stays~="${id}"]`)?.closest(".leaflet-marker-icon")
+      || document.querySelector(`.card[data-id="${id}"]`);
+  if (target) target.focus({preventScroll:true});
+  lastTrigger = null;
+}
+function requestCloseSheet(){
+  if (!$("#sheet").classList.contains("open")) return;
+  if (history.state?.staysUI === "sheet") history.back(); else closeSheetUI();
+}
+$("#sheetclose").addEventListener("click",()=>{ buzz(12); requestCloseSheet(); });
+document.addEventListener("keydown",e=>{
+  if (e.key === "Escape"){ requestCloseSheet(); requestCloseFilters(); requestCloseCluster(); }
+});
+/* Back button closes the topmost UI instead of leaving the site */
+addEventListener("popstate", e => {
+  const st = e.state || {};
+  if ($("#sheet").classList.contains("open") && st.staysUI !== "sheet") closeSheetUI();
+  else if (st.staysUI === "sheet" && st.id && st.id !== state.selectedId)
+    selectStay(st.id, {replaceHistory:true});
+  if ($("#clustersheet").classList.contains("open") && st.staysUI !== "cluster") closeClusterUI();
+  if ($("#filtersheet").classList.contains("open") && st.staysUI !== "filter") closeFiltersUI();
+  if (st.staysUI === "view" && st.view) setView(st.view, false);
+  else if (!st.staysUI && state.view === "map" && !$("#sheet").classList.contains("open"))
+    setView("feed", false);
+});
+
+/* ---------- theme (cinematic dark default) ---------- */
+const sunSVG='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+const moonSVG='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg>';
+function setTheme(t, persist){
+  document.documentElement.dataset.theme = t;
+  $("#themebtn").innerHTML = t==="dark" ? sunSVG : moonSVG;
+  $("#themebtn").setAttribute("aria-label", t==="dark" ? "Switch to day mode" : "Switch to dark mode");
+  setTiles(t);
+  if (persist) try{ localStorage.setItem("stays-theme", t); }catch(e){}
+}
+$("#themebtn").addEventListener("click",()=>{
+  buzz(8);
+  setTheme(document.documentElement.dataset.theme==="dark" ? "light" : "dark", true);
+});
+
+/* ---------- locate + toast ---------- */
+let toastTimer;
+function toast(msg){
+  const t=$("#toast"); t.textContent=msg; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.remove("show"),3500);
+}
+let locMarker=null;
+$("#locate").addEventListener("click",()=>{
+  buzz(8);
+  if (!navigator.geolocation){ toast("Location unavailable — showing all stays"); return; }
+  navigator.geolocation.getCurrentPosition(pos=>{
+    const {latitude:la, longitude:lo, accuracy} = pos.coords;
+    if (locMarker) map.removeLayer(locMarker);
+    locMarker = L.layerGroup([
+      L.circle([la,lo],{radius:accuracy,color:"#C2410C",weight:1,fillOpacity:.12}),
+      L.circleMarker([la,lo],{radius:7,color:"#fff",weight:2.5,fillColor:"#C2410C",fillOpacity:1})
+    ]).addTo(map);
+    reducedMotion ? map.setView([la,lo],12) : map.flyTo([la,lo],12,{duration:0.7});
+  },()=>toast("Location unavailable — showing all stays"),{timeout:8000});
+});
+
+/* ---------- cinematic India intro + regions ---------- */
+const REGIONS = [
+  {id:"wb", label:"West Bengal", test:s=>s.state==="West Bengal"},
+  {id:"north", label:"North Bengal hills", test:s=>["Darjeeling","Kalimpong","Jalpaiguri","Alipurduar"].includes(s.district)},
+  {id:"kolkata", label:"Kolkata & south", test:s=>["Kolkata","Kolkata (North 24 Parganas)","South 24 Parganas"].includes(s.district)},
+  {id:"coast", label:"Digha & coast", test:s=>s.district==="Purba Medinipur"},
+  {id:"west", label:"Purulia–Jhargram", test:s=>["Purulia","Jhargram"].includes(s.district)},
+  {id:"odisha", label:"Puri, Odisha", test:s=>s.state==="Odisha"},
+  {id:"kerala", label:"Kerala", test:s=>s.state==="Kerala"},
+  {id:"sikkim", label:"Sikkim", test:s=>s.state==="Sikkim"},
+  {id:"himalaya", label:"Shimla & Shillong", test:s=>["Himachal Pradesh","Meghalaya"].includes(s.state)}
+];
+(function intro(){
+  const el = $("#intro");
+  let seen = false; try{ seen = sessionStorage.getItem("stays-intro-seen")==="1"; }catch(e){}
+  const deepLink = /stay=/.test(location.hash);
+  if (reducedMotion || seen || deepLink){ el.remove(); return; }
+  const K = Math.cos(22*Math.PI/180);
+  const X = lng => (lng-67.5)*K*10, Y = lat => (37.6-lat)*10;
+  const paths = INDIA_RINGS.map(r =>
+    `<path class="land" pathLength="1" d="M${r.map(c=>X(c[0]).toFixed(1)+" "+Y(c[1]).toFixed(1)).join("L")}Z"/>`).join("");
+  const sorted = [...STAYS].sort((a,b)=>b.lat-a.lat);
+  const halos = sorted.map((s,i) =>
+    `<circle class="dot halo" cx="${X(s.lng).toFixed(1)}" cy="${Y(s.lat).toFixed(1)}" r="7" style="animation-delay:${950+Math.min(i*14,700)}ms"/>`).join("");
+  const dots = sorted.map((s,i) =>
+    `<circle class="dot${s.price_min_inr!=null?" priced":""}" cx="${X(s.lng).toFixed(1)}" cy="${Y(s.lat).toFixed(1)}" r="${s.price_min_inr!=null?3.6:2.7}" style="animation-delay:${950+Math.min(i*14,700)}ms"/>`).join("");
+  const svg = $("#indiasvg");
+  svg.setAttribute("viewBox", `0 0 ${X(97.8).toFixed(0)} ${Y(6.4).toFixed(0)}`);
+  svg.innerHTML = paths + halos + dots;
+  $("#regions").innerHTML = REGIONS.map(r => {
+    const n = STAYS.filter(r.test).length;
+    return `<button class="regionbtn" data-region="${r.id}">${esc(r.label)}<small>${n}</small></button>`;
+  }).join("");
+  requestAnimationFrame(()=>el.classList.add("play"));
+  setTimeout(()=>el.classList.add("ready"), 1450);
+  let finished = false, autoTimer = setTimeout(()=>finish("feed"), 6500);
+  function finish(mode, region){
+    if (finished) return; finished = true;
+    clearTimeout(autoTimer);
+    try{ sessionStorage.setItem("stays-intro-seen","1"); }catch(e){}
+    el.classList.add("done");
+    setTimeout(()=>el.remove(), 560);
+    if (mode === "region" && region){
+      setView("map");
+      const list = STAYS.filter(region.test);
+      setTimeout(()=>reframe(list), 320);
+      toast(`${region.label} — ${list.length} stays`);
+    } else setView("feed", false);
+  }
+  $("#regions").querySelectorAll(".regionbtn").forEach(b=>b.addEventListener("click",()=>{
+    buzz(10);
+    finish("region", REGIONS.find(r=>r.id===b.dataset.region));
+  }));
+  $("#introExplore").addEventListener("click",()=>{ buzz(10); finish("feed"); });
+  el.addEventListener("pointerdown", e=>{
+    if (e.target === el || e.target.closest("svg,h2,p")) finish("feed");
+  });
+})();
+
+/* ---------- init ---------- */
+(function init(){
+  let saved = null; try{ saved = localStorage.getItem("stays-theme"); }catch(e){}
+  setTheme(saved || "dark", false);   /* cinematic dark default */
+  history.replaceState({staysUI:"view", view:"feed"}, "", location.href);
+  const ic=document.querySelector("#introcount"); if(ic) ic.textContent=STAYS.length;
+  document.querySelector("#search").placeholder=`Search ${STAYS.length} affordable stays…`;
+  setView("feed", false);
+  render(false);
+  const m = location.hash.match(/stay=([\w-]+)/);
+  if (m && STAYS.some(s=>s.id===m[1]))
+    setTimeout(()=>selectStay(m[1], {fly:true}), 250);
+  addEventListener("resize", ()=>map.invalidateSize());
+   /* test/debug hook */
+})();
+</script>
+</body>
+</html>
