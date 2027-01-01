@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Homepage only, honestly: individual stays live at /#stay=<slug> hash
+     links in a single-page app. Hash fragments are not crawlable URLs, so
+     listing 254 of them here would be fake. Per-stay sitemap entries need
+     real server routes (e.g. /stay/<slug>) — future work, not invented here. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://travel.priyabrata.fun/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
