@@ -1,0 +1,1613 @@
+{
+ "generated": "2026-12-31",
+ "rule": "Badge only govt / govt-owned subsidiary operators with evidence in data; staff clubs/co-ops/unions and unproven names get no badge (see uncertain).",
+ "counts": {
+  "total": 254,
+  "govt": 135,
+  "private": 119,
+  "uncertain_no_badge": 15
+ },
+ "stays": {
+  "purulia-youth-hostel": {
+   "name": "Purulia Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "gangasagar-youth-abas-youth-hostel": {
+   "name": "Gangasagar Youth Abas (Youth Hostel)",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "sagar-inspection-bungalow": {
+   "name": "Sagar Inspection Bungalow",
+   "govt": true,
+   "kind": "zilla-parishad",
+   "operator": "South 24 Parganas Zilla Parishad"
+  },
+  "takdah-forest-guest-house-takdah-forest-club": {
+   "name": "Takdah Forest Guest House / Takdah Forest Club",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "pwd-inspection-bungalow-takdah": {
+   "name": "PWD Inspection Bungalow, Takdah",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB PWD"
+  },
+  "niharika-wbcadc-ajodhya-hills-project": {
+   "name": "Niharika (WBCADC Ajodhya Hills Project)",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBCADC"
+  },
+  "malavika-wbcadc-ajodhya-hills-project": {
+   "name": "Malavika (WBCADC Ajodhya Hills Project)",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBCADC"
+  },
+  "kumari-kanan-eco-tourism-complex": {
+   "name": "Kumari Kanan Eco Tourism Complex",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBCADC"
+  },
+  "bolpur-youth-hostel-birbhum-bolpur": {
+   "name": "Bolpur Youth Hostel (BIRBHUM_Bolpur)",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "pwd-inspection-bungalow-bolpur": {
+   "name": "PWD Inspection Bungalow, Bolpur",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB PWD"
+  },
+  "jagadish-guest-house": {
+   "name": "Jagadish Guest House",
+   "govt": true,
+   "kind": "panchayat",
+   "operator": "Panchayat Tourism (WB PRD)"
+  },
+  "maa-kankali-guest-house": {
+   "name": "Maa Kankali Guest House",
+   "govt": true,
+   "kind": "panchayat",
+   "operator": "Panchayat Tourism (WB PRD)"
+  },
+  "rangabitan-tourism-property": {
+   "name": "Rangabitan Tourism Property",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBTDCL"
+  },
+  "baul-bitan-tourism-property": {
+   "name": "Baul Bitan Tourism Property",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBTDCL"
+  },
+  "shantobitan-tourism-property": {
+   "name": "Shantobitan Tourism Property",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBTDCL"
+  },
+  "sharad-sadan": {
+   "name": "Sharad Sadan",
+   "govt": true,
+   "kind": "municipal",
+   "operator": "Howrah Municipal Corporation"
+  },
+  "rajya-juba-kendra-state-youth-centre": {
+   "name": "Rajya Juba Kendra (State Youth Centre)",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "jalpaiguri-bhavan": {
+   "name": "Jalpaiguri Bhavan",
+   "govt": true,
+   "kind": "zilla-parishad",
+   "operator": "Jalpaiguri Zilla Parishad"
+  },
+  "murshidabad-bhavan": {
+   "name": "Murshidabad Bhavan",
+   "govt": true,
+   "kind": "zilla-parishad",
+   "operator": "Murshidabad Zilla Parishad"
+  },
+  "malda-bhavan": {
+   "name": "Malda Bhavan",
+   "govt": true,
+   "kind": "zilla-parishad",
+   "operator": "Panchayat Tourism (WB PRD)"
+  },
+  "tashiding-tourism-property-tasding-tourist-lodge": {
+   "name": "Tashiding Tourism Property / Tasding Tourist Lodge",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBTDCL"
+  },
+  "siliguri-guest-house-siliguri-atithi-nibas": {
+   "name": "Siliguri Guest House (Siliguri Atithi Nibas)",
+   "govt": true,
+   "kind": "municipal",
+   "operator": "Siliguri Municipal Corporation"
+  },
+  "pwd-inspection-bungalow-siliguri": {
+   "name": "PWD Inspection Bungalow, Siliguri",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB PWD"
+  },
+  "mongpong-wilderness-camp-mongpong-eco-tourism-ce": {
+   "name": "Mongpong Wilderness Camp / Mongpong Eco Tourism Center",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "pwd-inspection-bungalow-peshok": {
+   "name": "PWD Inspection Bungalow, Peshok",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB PWD"
+  },
+  "amrapali-resort-aparajita-cottage": {
+   "name": "Amrapali Resort / Aparajita Cottage",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "dighali-tourism-property-1": {
+   "name": "Dighali Tourism Property-1",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBTDCL"
+  },
+  "pwd-inspection-bungalow-digha": {
+   "name": "PWD Inspection Bungalow, Digha",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB PWD"
+  },
+  "hotel-dolphin": {
+   "name": "Hotel Dolphin",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-saikatabas": {
+   "name": "Hotel Saikatabas",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-sea-hawk": {
+   "name": "Hotel Sea-Hawk",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "puri-hotel": {
+   "name": "Puri Hotel",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "dheu-tourist-lodge-benfish": {
+   "name": "Dheu Tourist Lodge (Benfish)",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "Benfish"
+  },
+  "raktajaba-tourist-lodge-benfish": {
+   "name": "Raktajaba Tourist Lodge (Benfish)",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "Benfish"
+  },
+  "lodhashuli-prakriti-parjatan-kendra-eco-tourism-": {
+   "name": "Lodhashuli Prakriti Parjatan Kendra / Eco Tourism Centre (WBFDC)",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "tapovan-forest-rest-house": {
+   "name": "Tapovan Forest Rest House",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "jhargram-rajbari-tourist-complex": {
+   "name": "Jhargram Rajbari Tourist Complex",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBTDCL"
+  },
+  "pwd-inspection-bungalow-jhargram": {
+   "name": "PWD Inspection Bungalow, Jhargram",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB PWD"
+  },
+  "hotel-alice-villa": {
+   "name": "Hotel Alice Villa",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "pwd-bungalow-darjeeling": {
+   "name": "PWD Bungalow, Darjeeling",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB PWD"
+  },
+  "hotel-priyanka-kamarhati-municipality-holiday-ho": {
+   "name": "Hotel Priyanka (Kamarhati Municipality holiday home)",
+   "govt": true,
+   "kind": "municipal",
+   "operator": "Kamarhati Municipality"
+  },
+  "view-point-residency-kamarhati-municipality-holi": {
+   "name": "View Point Residency (Kamarhati Municipality holiday home)",
+   "govt": true,
+   "kind": "municipal",
+   "operator": "Kamarhati Municipality"
+  },
+  "indralok-kamarhati-municipality-holiday-home": {
+   "name": "Indralok (Kamarhati Municipality holiday home)",
+   "govt": true,
+   "kind": "municipal",
+   "operator": "Kamarhati Municipality"
+  },
+  "suraj-kiran-kamarhati-municipality-holiday-home": {
+   "name": "Suraj Kiran (Kamarhati Municipality holiday home)",
+   "govt": true,
+   "kind": "municipal",
+   "operator": "Kamarhati Municipality"
+  },
+  "mangrove-guest-house-complex-henry-s-island": {
+   "name": "Mangrove Guest House Complex (Henry's Island)",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBSFDC"
+  },
+  "sundari-guest-house-complex-henry-s-island-frese": {
+   "name": "Sundari Guest House Complex (Henry's Island / Fresergunj)",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBSFDC"
+  },
+  "amrapali-guest-house-complex": {
+   "name": "Amrapali Guest House Complex",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBSFDC"
+  },
+  "pwd-inspection-bungalow-chalsa": {
+   "name": "PWD Inspection Bungalow, Chalsa",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB PWD"
+  },
+  "pwd-bungalow-madarihat": {
+   "name": "PWD Bungalow, Madarihat",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBTDCL"
+  },
+  "majumdar-niwas-dvc-guest-house": {
+   "name": "Majumdar Niwas (DVC Guest House)",
+   "govt": true,
+   "kind": "govt-psu",
+   "operator": "DVC"
+  },
+  "netarhat-dak-bangla": {
+   "name": "Netarhat Dak Bangla",
+   "govt": true,
+   "kind": "zilla-parishad",
+   "operator": "Zilla Parishad"
+  },
+  "pwd-rest-house-ernakulam": {
+   "name": "PWD Rest House, Ernakulam",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "Kerala PWD"
+  },
+  "pwd-rest-house-munnar": {
+   "name": "PWD Rest House, Munnar",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "Kerala PWD"
+  },
+  "pwd-inspection-bungalow-rest-house-thekkady": {
+   "name": "PWD Inspection Bungalow / Rest House, Thekkady",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "Kerala PWD"
+  },
+  "pwd-rest-house-alappuzha": {
+   "name": "PWD Rest House, Alappuzha",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "Kerala PWD"
+  },
+  "the-waves": {
+   "name": "The Waves",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "sandpiper-guest-house": {
+   "name": "Sandpiper Guest House",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-mahamaya-dham": {
+   "name": "Hotel Mahamaya Dham",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "anindita-holiday-home": {
+   "name": "Anindita Holiday Home",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "apanjan": {
+   "name": "Apanjan",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "gulmohar-lodge": {
+   "name": "Gulmohar Lodge",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-prantik": {
+   "name": "Hotel Prantik",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "basumati": {
+   "name": "Basumati",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "anandasadan-holiday-inn": {
+   "name": "Anandasadan Holiday Inn",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "saikatshree-lodge": {
+   "name": "Saikatshree Lodge",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-swapnodeep-residency": {
+   "name": "Hotel Swapnodeep Residency",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-aishwarya": {
+   "name": "Hotel Aishwarya",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-sagarbela": {
+   "name": "Hotel Sagarbela",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-swapnodeep": {
+   "name": "Hotel Swapnodeep",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "shyam-sundar-abash": {
+   "name": "Shyam Sundar Abash",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "canara-guest-house": {
+   "name": "Canara Guest House",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-oasis": {
+   "name": "Hotel Oasis",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-nandan": {
+   "name": "Hotel Nandan",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-bharat": {
+   "name": "Hotel Bharat",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "rathindra-krishna-biram-nilay": {
+   "name": "Rathindra Krishna Biram Nilay",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "santiniketan-guest-house": {
+   "name": "Santiniketan Guest House",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "pushpanjali": {
+   "name": "Pushpanjali",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-indradeb": {
+   "name": "Hotel Indradeb",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "iacs-guest-house": {
+   "name": "IACS Guest House",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "moti-lodge": {
+   "name": "Moti Lodge",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-sukanya": {
+   "name": "Hotel Sukanya",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "baishakhi-guest-house": {
+   "name": "Baishakhi Guest House",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "upal-upakuley": {
+   "name": "Upal-Upakuley",
+   "govt": true,
+   "kind": "municipal",
+   "operator": "Kamarhati Municipality"
+  },
+  "hotel-arnab": {
+   "name": "Hotel Arnab",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "sayantani": {
+   "name": "Sayantani",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-swapnapuri": {
+   "name": "Hotel Swapnapuri",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "n-2-sector-holiday-unit": {
+   "name": "N-2 Sector Holiday Unit",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-piku-s": {
+   "name": "Hotel Piku's",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-surf-ride": {
+   "name": "Hotel Surf Ride",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "nilangyan": {
+   "name": "Nilangyan",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "sonar-tori": {
+   "name": "Sonar Tori",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-priyadarshini": {
+   "name": "Hotel Priyadarshini",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "new-subhashini-bhavan": {
+   "name": "New Subhashini Bhavan",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hindustan-insurance-holiday-home": {
+   "name": "Hindustan Insurance Holiday Home",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "jardine-guest-house": {
+   "name": "Jardine Guest House",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-satabdi": {
+   "name": "Hotel Satabdi",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "ispat-samabay-bhavan": {
+   "name": "Ispat Samabay Bhavan",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "tea-board-guest-house": {
+   "name": "Tea Board Guest House",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-basant-priya": {
+   "name": "Hotel Basant Priya",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-taj-mahal": {
+   "name": "Hotel Taj Mahal",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "sonar-tori-sbi": {
+   "name": "Sonar Tori (SBI)",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "amrita-hotel": {
+   "name": "Amrita Hotel",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-tirupati": {
+   "name": "Hotel Tirupati",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "golden-coast": {
+   "name": "Golden Coast",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "tulika": {
+   "name": "Tulika",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-new-amrita": {
+   "name": "Hotel New Amrita",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "nayantara": {
+   "name": "Nayantara",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "uco-recreation-holiday-home": {
+   "name": "UCO Recreation Holiday Home",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "new-samrat": {
+   "name": "New Samrat",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "uco-holiday-home-picnic-spot": {
+   "name": "UCO Holiday Home (Picnic Spot)",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "union-retirees-holiday-home": {
+   "name": "Union Retirees Holiday Home",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "own-building-ubi": {
+   "name": "Own Building (UBI)",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "abasarika": {
+   "name": "Abasarika",
+   "govt": true,
+   "kind": "govt-board",
+   "operator": "WB Labour Welfare Board"
+  },
+  "riddhi-siddhi-residency": {
+   "name": "Riddhi Siddhi Residency",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "own-building-45a-t-n-road": {
+   "name": "Own Building (45A T.N. Road)",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-mount-view": {
+   "name": "Hotel Mount View",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-soumitra": {
+   "name": "Hotel Soumitra",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "shrestha-lodge-h-d-lama-road-listing": {
+   "name": "Shrestha Lodge (H.D. Lama Road listing)",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-crystal": {
+   "name": "Hotel Crystal",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-star-bengal": {
+   "name": "Hotel Star Bengal",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-sonali": {
+   "name": "Hotel Sonali",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-siddharth": {
+   "name": "Hotel Siddharth",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-mayfair": {
+   "name": "Hotel Mayfair",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "annandale": {
+   "name": "Annandale",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "alpine-hotel": {
+   "name": "Alpine Hotel",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-singalila": {
+   "name": "Hotel Singalila",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "mayfair-annexe": {
+   "name": "Mayfair Annexe",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-pema": {
+   "name": "Hotel Pema",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-ashoka-palace": {
+   "name": "Hotel Ashoka Palace",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-golden-leaf": {
+   "name": "Hotel Golden Leaf",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-birdie-s-nest": {
+   "name": "Hotel Birdie's Nest",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "own-building-mahtab-chand": {
+   "name": "Own Building (Mahtab Chand)",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "swapnadeep": {
+   "name": "Swapnadeep",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "shrestha-lodge-laden-road-listing": {
+   "name": "Shrestha Lodge (Laden Road listing)",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "neils": {
+   "name": "Neils",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "snow-hill": {
+   "name": "Snow Hill",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "crystal-palace": {
+   "name": "Crystal Palace",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-himalaya": {
+   "name": "Hotel Himalaya",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "Benfish"
+  },
+  "asantulya-house": {
+   "name": "Asantulya House",
+   "govt": true,
+   "kind": "govt-board",
+   "operator": "WB Labour Welfare Board"
+  },
+  "shimla-kalibari-guest-house": {
+   "name": "Shimla Kalibari Guest House",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "ramakrishna-mission-guest-house-shillong": {
+   "name": "Ramakrishna Mission Guest House, Shillong",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "ramakrishna-math-guest-house-puri": {
+   "name": "Ramakrishna Math Guest House, Puri",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "ramakrishna-math-guest-house-bolpur-shantiniketa": {
+   "name": "Ramakrishna Math Guest House, Bolpur–Shantiniketan",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "king-stone-kamarhati-municipality-holiday-home": {
+   "name": "King Stone (Kamarhati Municipality holiday home)",
+   "govt": true,
+   "kind": "municipal",
+   "operator": "Kamarhati Municipality"
+  },
+  "dafla-gang-kamarhati-municipality-holiday-home": {
+   "name": "Dafla Gang (Kamarhati Municipality holiday home)",
+   "govt": true,
+   "kind": "municipal",
+   "operator": "Kamarhati Municipality"
+  },
+  "green-hills-kamarhati-municipality-holiday-home": {
+   "name": "Green Hills (Kamarhati Municipality holiday home)",
+   "govt": true,
+   "kind": "municipal",
+   "operator": "Kamarhati Municipality"
+  },
+  "rabon-valley-kamarhati-municipality-holiday-home": {
+   "name": "Rabon Valley (Kamarhati Municipality holiday home)",
+   "govt": true,
+   "kind": "municipal",
+   "operator": "Kamarhati Municipality"
+  },
+  "sivam-niketan-kamarhati-municipality-holiday-hom": {
+   "name": "Sivam Niketan (Kamarhati Municipality holiday home)",
+   "govt": true,
+   "kind": "municipal",
+   "operator": "Kamarhati Municipality"
+  },
+  "lav-kush-kamarhati-municipality-holiday-home": {
+   "name": "Lav-Kush (Kamarhati Municipality holiday home)",
+   "govt": true,
+   "kind": "municipal",
+   "operator": "Kamarhati Municipality"
+  },
+  "jagannath-villa": {
+   "name": "Jagannath Villa",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-sonar-kella": {
+   "name": "Hotel Sonar Kella",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "sagarika": {
+   "name": "Sagarika",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "ratnakar": {
+   "name": "Ratnakar",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "sea-view": {
+   "name": "Sea View",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "the-lord": {
+   "name": "The Lord",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "bani-bhawan": {
+   "name": "Bani Bhawan",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-anuradha": {
+   "name": "Hotel Anuradha",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "nani-niketan": {
+   "name": "Nani Niketan",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-sagar-bela": {
+   "name": "Hotel Sagar Bela",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-samudra": {
+   "name": "Hotel Samudra",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-sea-gull": {
+   "name": "Hotel Sea Gull",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-pushpak": {
+   "name": "Hotel Pushpak",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-bijoya": {
+   "name": "Hotel Bijoya",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-niladri": {
+   "name": "Hotel Niladri",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-raj": {
+   "name": "Hotel Raj",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-holiday-resort": {
+   "name": "Hotel Holiday Resort",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-shree-hari": {
+   "name": "Hotel Shree Hari",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-sea-palace": {
+   "name": "Hotel Sea Palace",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-golden-beach": {
+   "name": "Hotel Golden Beach",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "hotel-ananda-sadan": {
+   "name": "Hotel Ananda Sadan",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "indradeb-lodge": {
+   "name": "Indradeb Lodge",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "iacs-guest-lodge": {
+   "name": "IACS Guest Lodge",
+   "govt": false,
+   "kind": "private",
+   "operator": "IACS Staff Welfare Committee"
+  },
+  "union-bhavan": {
+   "name": "Union Bhavan",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "gun-shell-guest-lodge": {
+   "name": "Gun & Shell Guest Lodge",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "syama-prasad-lodge": {
+   "name": "Syama Prasad Lodge",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "ser-holiday-home": {
+   "name": "SER Holiday Home",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "South Eastern Railway"
+  },
+  "postal-niwas": {
+   "name": "Postal Niwas",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "excise-nivas": {
+   "name": "Excise Nivas",
+   "govt": false,
+   "kind": "private",
+   "operator": null
+  },
+  "rasikbill-eco-tourism-centre": {
+   "name": "Rasikbill Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "malangi-lodge": {
+   "name": "Malangi Lodge",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "mendabari-jungle-lodge": {
+   "name": "Mendabari Jungle Lodge",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "panjhora-eco-tourism-centre": {
+   "name": "Panjhora Eco-Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "dhupjhora-elephant-camp": {
+   "name": "Dhupjhora Elephant Camp",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "kalipur-eco-village": {
+   "name": "Kalipur Eco Village",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "lataguri-eco-tourism-centre": {
+   "name": "Lataguri Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "lataguri-hornbill-nest": {
+   "name": "Lataguri Hornbill Nest",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "murti-banani-eco-tourism-centre": {
+   "name": "Murti (Banani) Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "murti-eco-cottage": {
+   "name": "Murti Eco Cottage",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "neora-jungle-camp": {
+   "name": "Neora Jungle Camp",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "rhino-camp": {
+   "name": "Rhino Camp",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "gorubathan-eco-tourism-centre": {
+   "name": "Gorubathan Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "jholung-river-camp": {
+   "name": "Jholung River Camp",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "kalimpong-sailabash-eco-tourism-centre": {
+   "name": "Kalimpong - Sailabash Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "lava-eco-tourism-centre": {
+   "name": "Lava Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "lolegaon-eco-tourism-centre": {
+   "name": "Lolegaon Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "mouchuki-camp": {
+   "name": "Mouchuki Camp",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "paren-eco-tourism-centre": {
+   "name": "Paren Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "samsing-eco-tourism-centre": {
+   "name": "Samsing Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "suntaleykhola-eco-tourism-centre": {
+   "name": "Suntaleykhola Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "suntaleykhola-river-camp": {
+   "name": "Suntaleykhola River Camp",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "lepchajagat-eco-tourism-centre": {
+   "name": "Lepchajagat Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "chatakpur-eco-tourism-centre": {
+   "name": "Chatakpur Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "mirik-eco-tourism-centre": {
+   "name": "Mirik Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "bolpur-nic-eco-tourism-centre": {
+   "name": "Bolpur NIC Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "garchumuk-eco-tourism-centre": {
+   "name": "Garchumuk Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "garpanchkot-prakriti-bhraman-kendra": {
+   "name": "Garpanchkot Prakriti Bhraman Kendra",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "sonajhuri-prokriti-bhraman-kendra": {
+   "name": "Sonajhuri Prokriti Bhraman Kendra",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "susunia-eco-tourism-centre": {
+   "name": "Susunia Eco Tourism Centre",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "hatibari-prakriti-parjatan-kendra": {
+   "name": "Hatibari Prakriti Parjatan Kendra",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "jhargram-prakriti-porjoton-kendra": {
+   "name": "Jhargram Prakriti Porjoton Kendra",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "tajpur-prokriti-porjoton-kendra": {
+   "name": "Tajpur Prokriti Porjoton Kendra",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBFDC"
+  },
+  "nalban-food-park": {
+   "name": "Nalban Food Park",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBSFDC"
+  },
+  "oceana-guest-house-complex-i": {
+   "name": "Oceana Guest House Complex I",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBSFDC"
+  },
+  "oceana-guest-house-complex-ii": {
+   "name": "Oceana Guest House Complex II",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBSFDC"
+  },
+  "old-digha-bungalow-i": {
+   "name": "Old Digha Bungalow I",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBSFDC"
+  },
+  "old-digha-bungalow-ii": {
+   "name": "Old Digha Bungalow II",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBSFDC"
+  },
+  "matshyagandha-guest-house": {
+   "name": "Matshyagandha Guest House",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBSFDC"
+  },
+  "krishnabandh-guest-house-complex": {
+   "name": "Krishnabandh Guest House Complex",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBSFDC"
+  },
+  "giriraj-guest-house-complex": {
+   "name": "Giriraj Guest House Complex",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBSFDC"
+  },
+  "petuaghat-guest-house": {
+   "name": "Petuaghat Guest House",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBSFDC"
+  },
+  "digha-lake-bungalow": {
+   "name": "Digha Lake Bungalow",
+   "govt": true,
+   "kind": "govt-corporation",
+   "operator": "WBSFDC"
+  },
+  "bhutanghat-youth-hostel": {
+   "name": "Bhutanghat Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "jaldapara-youth-hostel": {
+   "name": "Jaldapara Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "bishnupur-youth-hostel": {
+   "name": "Bishnupur Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "mukutmonipur-youth-hostel": {
+   "name": "Mukutmonipur Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "ramkinkar-youth-hostel": {
+   "name": "Ramkinkar Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "susunia-youth-hostel": {
+   "name": "Susunia Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "bakreswer-youth-hostel": {
+   "name": "Bakreswer Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "massanjore-youth-hostel": {
+   "name": "Massanjore Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "coochbehar-youth-hostel": {
+   "name": "Coochbehar Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "balurghat-youth-hostel": {
+   "name": "Balurghat Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "howrah-youth-hostel": {
+   "name": "Howrah Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "chalsa-youth-hostel": {
+   "name": "Chalsa Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "gajoldoba-youth-hostel": {
+   "name": "Gajoldoba Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "jadavpur-kishore-bharati-youth-hostel": {
+   "name": "Jadavpur Kishore Bharati Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "navaprajanma-state-youth-hostel": {
+   "name": "Navaprajanma State Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "navaprajanma-state-youth-hostel-annex": {
+   "name": "Navaprajanma State Youth Hostel Annex",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "malda-multifacility-centre": {
+   "name": "Malda Multifacility Centre",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "malda-youth-hostel": {
+   "name": "Malda Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "lalbagh-youth-hostel": {
+   "name": "Lalbagh Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "mayapur-youth-hostel": {
+   "name": "Mayapur Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "nabadwip-youth-hostel": {
+   "name": "Nabadwip Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "asansol-youth-hostel": {
+   "name": "Asansol Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "durgapur-youth-hostel": {
+   "name": "Durgapur Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "kazi-najrul-yuba-abas-churulia": {
+   "name": "Kazi Najrul Yuba Abas (Churulia)",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "maithon-youth-hostel": {
+   "name": "Maithon Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "rangamati-youth-hostel": {
+   "name": "Rangamati Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "digha-youth-hostel": {
+   "name": "Digha Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "haldia-youth-hostel": {
+   "name": "Haldia Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "ayodhya-pahar-youth-hostel": {
+   "name": "Ayodhya Pahar Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "joychandi-pahar-youth-hostel": {
+   "name": "Joychandi Pahar Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "dabgram-youth-hostel": {
+   "name": "Dabgram Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "kanchanjangha-youth-hostel": {
+   "name": "Kanchanjangha Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  },
+  "karnajora-youth-hostel": {
+   "name": "Karnajora Youth Hostel",
+   "govt": true,
+   "kind": "govt-department",
+   "operator": "WB Youth Services & Sports"
+  }
+ },
+ "uncertain": [
+  {
+   "name": "Tapovan Forest Rest House",
+   "slug": "tapovan-forest-rest-house",
+   "reason": "forest rest house by name, operator not in data"
+  },
+  {
+   "name": "Canara Guest House",
+   "slug": "canara-guest-house",
+   "reason": "run by Canara Bank Staff Recreation Club"
+  },
+  {
+   "name": "IACS Guest House",
+   "slug": "iacs-guest-house",
+   "reason": "run by IACS Staff Welfare Committee"
+  },
+  {
+   "name": "Hindustan Insurance Holiday Home",
+   "slug": "hindustan-insurance-holiday-home",
+   "reason": "Hindustan Insurance Employees Co-operative Credit Society"
+  },
+  {
+   "name": "Ispat Samabay Bhavan",
+   "slug": "ispat-samabay-bhavan",
+   "reason": "SAIL Employees Co-op Society"
+  },
+  {
+   "name": "Tea Board Guest House",
+   "slug": "tea-board-guest-house",
+   "reason": "Tea Board Workmen's Association"
+  },
+  {
+   "name": "Sonar Tori (SBI)",
+   "slug": "sonar-tori-sbi",
+   "reason": "ESI Co-operative Credit Society (beside SBI, not SBI-run)"
+  },
+  {
+   "name": "UCO Recreation Holiday Home",
+   "slug": "uco-recreation-holiday-home",
+   "reason": "UCO Bank Staff Recreation Club"
+  },
+  {
+   "name": "UCO Holiday Home (Picnic Spot)",
+   "slug": "uco-holiday-home-picnic-spot",
+   "reason": "UCO Bank Staff Recreation Club"
+  },
+  {
+   "name": "Union Retirees Holiday Home",
+   "slug": "union-retirees-holiday-home",
+   "reason": "Union Bank Retirees' Association"
+  },
+  {
+   "name": "Own Building (UBI)",
+   "slug": "own-building-ubi",
+   "reason": "United Bank Employees Co-operative Credit Society"
+  },
+  {
+   "name": "Union Bhavan",
+   "slug": "union-bhavan",
+   "reason": "Union Bank Employees Society"
+  },
+  {
+   "name": "Gun & Shell Guest Lodge",
+   "slug": "gun-shell-guest-lodge",
+   "reason": "Ordnance Factory Staff Club"
+  },
+  {
+   "name": "Postal Niwas",
+   "slug": "postal-niwas",
+   "reason": "Postal & RMS Staff Society"
+  },
+  {
+   "name": "Excise Nivas",
+   "slug": "excise-nivas",
+   "reason": "Central Excise Staff Club"
+  }
+ ]
+}

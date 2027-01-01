@@ -1,0 +1,3887 @@
+{
+  "purulia-youth-hostel": {
+    "name": "Purulia Youth Hostel",
+    "photos": [
+      {
+        "file": "purulia-youth-hostel.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "gangasagar-youth-abas-youth-hostel": {
+    "name": "Gangasagar Youth Abas (Youth Hostel)",
+    "photos": [
+      {
+        "file": "gangasagar-youth-abas-youth-hostel.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "sagar-inspection-bungalow": {
+    "name": "Sagar Inspection Bungalow",
+    "photos": [
+      {
+        "file": "sagar-inspection-bungalow.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "sagar-ib-fb-entrance.jpg",
+        "rank": 2,
+        "source": "FB post photo, entrance"
+      }
+    ]
+  },
+  "takdah-forest-guest-house-takdah-forest-club": {
+    "name": "Takdah Forest Guest House / Takdah Forest Club",
+    "photos": [
+      {
+        "file": "takdah-forest-guest-house-takdah-forest-club.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "wbfdc-takdah-club-eco-tourism-centre.jpg",
+        "rank": 1,
+        "source": "existing file, whole property"
+      }
+    ]
+  },
+  "niharika-wbcadc-ajodhya-hills-project": {
+    "name": "Niharika (WBCADC Ajodhya Hills Project)",
+    "photos": [
+      {
+        "file": "niharika-wbcadc-ajodhya-hills.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "malavika-wbcadc-ajodhya-hills-project": {
+    "name": "Malavika (WBCADC Ajodhya Hills Project)",
+    "photos": [
+      {
+        "file": "malavika-wbcadc-ajodhya-hills.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "kumari-kanan-eco-tourism-complex": {
+    "name": "Kumari Kanan Eco Tourism Complex",
+    "photos": [
+      {
+        "file": "kumari-kanan-eco-tourism-complex.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "bolpur-youth-hostel-birbhum-bolpur": {
+    "name": "Bolpur Youth Hostel (BIRBHUM_Bolpur)",
+    "photos": [
+      {
+        "file": "bolpur-youth-hostel-fb-entrance.jpg",
+        "rank": 1,
+        "source": "FB post photo, entrance with sign"
+      },
+      {
+        "file": "bolpur-youth-hostel-birbhum-bolpur.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "rangabitan-tourism-property": {
+    "name": "Rangabitan Tourism Property",
+    "photos": [
+      {
+        "file": "rangabitan-tourism-property.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "baul-bitan-tourism-property": {
+    "name": "Baul Bitan Tourism Property",
+    "photos": [
+      {
+        "file": "baul-bitan-tourism-property.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "baul-bitan-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/courtyard (M1 2026-12-31)"
+      },
+      {
+        "file": "baul-bitan-gmaps-2.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/approach (M1 2026-12-31)"
+      },
+      {
+        "file": "baul-bitan-gmaps-3.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M1 2026-12-31)"
+      }
+    ]
+  },
+  "shantobitan-tourism-property": {
+    "name": "Shantobitan Tourism Property",
+    "photos": [
+      {
+        "file": "shantobitan-tourism-property.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "shantobitan-gmaps-3.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, grounds/pool (M1 2026-12-31)"
+      },
+      {
+        "file": "shantobitan-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/path (M1 2026-12-31)"
+      },
+      {
+        "file": "shantobitan-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M1 2026-12-31)"
+      }
+    ]
+  },
+  "rajya-juba-kendra-state-youth-centre": {
+    "name": "Rajya Juba Kendra (State Youth Centre)",
+    "photos": [
+      {
+        "file": "rajya-juba-kendra-fb-whole.jpg",
+        "rank": 1,
+        "source": "FB post photo, whole building"
+      },
+      {
+        "file": "state-youth-centre-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign (M1 2026-12-31)"
+      },
+      {
+        "file": "state-youth-centre-gmaps-2.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/sign (M1 2026-12-31)"
+      },
+      {
+        "file": "rajya-juba-kendra-state-youth-centre.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "jalpaiguri-bhavan": {
+    "name": "Jalpaiguri Bhavan",
+    "photos": [
+      {
+        "file": "jalpaiguri-bhavan-fb-1.jpg",
+        "rank": 1,
+        "source": "FB post"
+      },
+      {
+        "file": "jalpaiguri-bhavan-gmaps-3.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/street (M1 2026-12-31)"
+      },
+      {
+        "file": "jalpaiguri-bhavan-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/sign (M1 2026-12-31)"
+      },
+      {
+        "file": "jalpaiguri-bhavan-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room/dorm (M1 2026-12-31)"
+      },
+      {
+        "file": "jalpaiguri-bhavan.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "murshidabad-bhavan": {
+    "name": "Murshidabad Bhavan",
+    "photos": [
+      {
+        "file": "murshidabad-bhavan.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "murshidabad-bhavan-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign (M1 2026-12-31)"
+      },
+      {
+        "file": "murshidabad-bhavan-gmaps-3.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M1 2026-12-31)"
+      },
+      {
+        "file": "murshidabad-bhavan-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M1 2026-12-31)"
+      }
+    ]
+  },
+  "malda-bhavan": {
+    "name": "Malda Bhavan",
+    "photos": [
+      {
+        "file": "malda-bhavan-fb-whole.jpg",
+        "rank": 1,
+        "source": "FB post photo, whole building with sign"
+      },
+      {
+        "file": "malda-bhavan-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M1 2026-12-31)"
+      },
+      {
+        "file": "malda-bhavan-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M1 2026-12-31)"
+      },
+      {
+        "file": "malda-bhavan.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "malda-bhavan-fb-room.jpg",
+        "rank": 3,
+        "source": "FB post photo, standard AC double room"
+      },
+      {
+        "file": "malda-bhavan-fb-executive.jpg",
+        "rank": 3,
+        "source": "FB post photo, deluxe/executive AC room"
+      },
+      {
+        "file": "malda-bhavan-fb-dorm.jpg",
+        "rank": 3,
+        "source": "FB post photo, 3-bed dorm"
+      },
+      {
+        "file": "malda-bhavan-fb-dorm4.jpg",
+        "rank": 3,
+        "source": "FB post photo, 4-bed dorm"
+      },
+      {
+        "file": "malda-bhavan-fb-bathroom.jpg",
+        "rank": 3,
+        "source": "FB post photo, bathroom"
+      }
+    ]
+  },
+  "tashiding-tourism-property-tasding-tourist-lodge": {
+    "name": "Tashiding Tourism Property / Tasding Tourist Lodge",
+    "photos": [
+      {
+        "file": "tashiding-tourism-property-tasding-tourist-lodge.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "siliguri-guest-house-siliguri-atithi-nibas": {
+    "name": "Siliguri Guest House (Siliguri Atithi Nibas)",
+    "photos": [
+      {
+        "file": "siliguri-guest-house-siliguri-atithi-nibas.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "pwd-inspection-bungalow-siliguri": {
+    "name": "PWD Inspection Bungalow, Siliguri",
+    "photos": [
+      {
+        "file": "pwd-inspection-bungalow-siliguri.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "pwd-siliguri-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/grounds (M1 2026-12-31)"
+      },
+      {
+        "file": "pwd-siliguri-gmaps-2.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/gate (M1 2026-12-31)"
+      },
+      {
+        "file": "pwd-siliguri-gmaps-3.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M1 2026-12-31)"
+      }
+    ]
+  },
+  "mongpong-wilderness-camp-mongpong-eco-tourism-ce": {
+    "name": "Mongpong Wilderness Camp / Mongpong Eco Tourism Center",
+    "photos": [
+      {
+        "file": "mongpong-wilderness-camp-mongpong-eco-tourism-center.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "wbfdc-mongpong-eco-tourism-centre.jpg",
+        "rank": 1,
+        "source": "existing file, cottages"
+      }
+    ]
+  },
+  "amrapali-resort-aparajita-cottage": {
+    "name": "Amrapali Resort / Aparajita Cottage",
+    "photos": [
+      {
+        "file": "amrapali-resort-fb-whole.jpg",
+        "rank": 1,
+        "source": "FB post photo, cottages whole view"
+      },
+      {
+        "file": "aparajita-cottage-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/cottages (M1 2026-12-31)"
+      },
+      {
+        "file": "aparajita-cottage-gmaps-3.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/grounds (M1 2026-12-31)"
+      },
+      {
+        "file": "aparajita-cottage-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M1 2026-12-31)"
+      },
+      {
+        "file": "amrapali-resort-aparajita-cottage.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "amrapali-resort-fb-entrance.jpg",
+        "rank": 2,
+        "source": "FB post photo, entrance sign"
+      }
+    ]
+  },
+  "dighali-tourism-property-1": {
+    "name": "Dighali Tourism Property-1",
+    "photos": [
+      {
+        "file": "dighali-tourism-property-1.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "pwd-inspection-bungalow-digha": {
+    "name": "PWD Inspection Bungalow, Digha",
+    "photos": [
+      {
+        "file": "pwd-digha-fb-whole.jpg",
+        "rank": 1,
+        "source": "FB post photo, whole building, sign Inspection Bungalow Annexe"
+      },
+      {
+        "file": "pwd-digha-gmaps-3.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/approach (M1 2026-12-31)"
+      },
+      {
+        "file": "pwd-digha-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, grounds/entrance (M1 2026-12-31)"
+      },
+      {
+        "file": "pwd-digha-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M1 2026-12-31)"
+      },
+      {
+        "file": "pwd-inspection-bungalow-digha.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "pwd-digha-fb-entrance.jpg",
+        "rank": 2,
+        "source": "FB post photo, entrance"
+      },
+      {
+        "file": "pwd-digha-fb-room.jpg",
+        "rank": 3,
+        "source": "FB post photo, AC room"
+      },
+      {
+        "file": "pwd-digha-fb-balconies.jpg",
+        "rank": 3,
+        "source": "FB post photo, balconies exterior"
+      },
+      {
+        "file": "pwd-digha-fb-bathroom.jpg",
+        "rank": 3,
+        "source": "FB post photo, bathroom"
+      }
+    ]
+  },
+  "hotel-dolphin": {
+    "name": "Hotel Dolphin",
+    "photos": [
+      {
+        "file": "hotel-dolphin-old-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-dolphin-digha.jpg",
+        "rank": 3,
+        "source": "existing file, people photo"
+      }
+    ]
+  },
+  "hotel-saikatabas": {
+    "name": "Hotel Saikatabas",
+    "photos": [
+      {
+        "file": "hotel-saikatabas.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "digha-saikatabas-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M1 2026-12-31)"
+      },
+      {
+        "file": "digha-saikatabas-gmaps-3.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/sign SAIKATABAS (M1 2026-12-31)"
+      },
+      {
+        "file": "digha-saikatabas-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M1 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-sea-hawk": {
+    "name": "Hotel Sea-Hawk",
+    "photos": [
+      {
+        "file": "hotel-sea-hawk.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "puri-hotel": {
+    "name": "Puri Hotel",
+    "photos": [
+      {
+        "file": "puri-hotel.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "dheu-tourist-lodge-benfish": {
+    "name": "Dheu Tourist Lodge (Benfish)",
+    "photos": [
+      {
+        "file": "dheu-tourist-lodge-benfish-official-1.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "hotel-dheu-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign BENFISH DHEU (M2 2026-12-31)"
+      },
+      {
+        "file": "hotel-dheu-gmaps-3.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/porch (M2 2026-12-31)"
+      },
+      {
+        "file": "hotel-dheu-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M2 2026-12-31)"
+      },
+      {
+        "file": "dheu-tourist-lodge-benfish.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "raktajaba-tourist-lodge-benfish": {
+    "name": "Raktajaba Tourist Lodge (Benfish)",
+    "photos": [
+      {
+        "file": "raktajaba-tourist-lodge-benfish.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "raktajaba-gmaps-3.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M2 2026-12-31)"
+      },
+      {
+        "file": "raktajaba-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M2 2026-12-31)"
+      },
+      {
+        "file": "raktajaba-gmaps-1.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, surroundings/lake view (M2 2026-12-31)"
+      }
+    ]
+  },
+  "lodhashuli-prakriti-parjatan-kendra-eco-tourism-": {
+    "name": "Lodhashuli Prakriti Parjatan Kendra / Eco Tourism Centre (WBFDC)",
+    "photos": [
+      {
+        "file": "wbfdc-lodhasuli-prokriti-porjoton-kendra.jpg",
+        "rank": 1,
+        "source": "existing file, whole property"
+      },
+      {
+        "file": "lodhasuli-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M2 2026-12-31)"
+      },
+      {
+        "file": "lodhasuli-gmaps-3.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/gate sign (M2 2026-12-31)"
+      },
+      {
+        "file": "lodhasuli-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M2 2026-12-31)"
+      },
+      {
+        "file": "lodhashuli-fb-whole.jpg",
+        "rank": 1,
+        "source": "FB post photo, whole property, caption-confirmed"
+      },
+      {
+        "file": "lodhashuli-prakriti-parjatan-kendra-eco-tourism-centre.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "lodhashuli-fb-entrance.jpg",
+        "rank": 2,
+        "source": "FB post photo, entrance sign Lodhashuli Eco Tourism Centre"
+      },
+      {
+        "file": "lodhashuli-fb-room.jpg",
+        "rank": 3,
+        "source": "FB post photo, AC double room"
+      }
+    ]
+  },
+  "tapovan-forest-rest-house": {
+    "name": "Tapovan Forest Rest House",
+    "photos": [
+      {
+        "file": "tapovan-forest-rest-house.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "jhargram-rajbari-tourist-complex": {
+    "name": "Jhargram Rajbari Tourist Complex",
+    "photos": [
+      {
+        "file": "jhargram-rajbari-tourist-complex.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "jhargram-rajbari-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/grounds (M2 2026-12-31)"
+      },
+      {
+        "file": "jhargram-rajbari-gmaps-3.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/gate (M2 2026-12-31)"
+      },
+      {
+        "file": "jhargram-rajbari-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M2 2026-12-31)"
+      },
+      {
+        "file": "jhargram-rajbari-fb-1.jpg",
+        "rank": 1,
+        "source": "FB post photo, welcome sign Jhargram Rajbari Tourist Complex"
+      },
+      {
+        "file": "jhargram-rajbari-fb-room.jpg",
+        "rank": 3,
+        "source": "FB post photo, room"
+      }
+    ]
+  },
+  "pwd-inspection-bungalow-jhargram": {
+    "name": "PWD Inspection Bungalow, Jhargram",
+    "photos": [
+      {
+        "file": "jhargram-pwd-ib-fb-entrance.jpg",
+        "rank": 2,
+        "source": "FB post photo, entrance sign Inspection Bungalow PWD Jhargram"
+      },
+      {
+        "file": "pwd-jhargram-gmaps-2.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M2 2026-12-31)"
+      },
+      {
+        "file": "pwd-jhargram-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/gate (M2 2026-12-31)"
+      },
+      {
+        "file": "pwd-jhargram-gmaps-3.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M2 2026-12-31)"
+      },
+      {
+        "file": "pwd-inspection-bungalow-jhargram.jpg",
+        "rank": 3,
+        "source": "existing"
+      },
+      {
+        "file": "jhargram-pwd-ib-fb-room.jpg",
+        "rank": 3,
+        "source": "FB post photo, AC double room"
+      }
+    ]
+  },
+  "hotel-alice-villa": {
+    "name": "Hotel Alice Villa",
+    "photos": [
+      {
+        "file": "hotel-alice-villa.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "pwd-bungalow-darjeeling": {
+    "name": "PWD Bungalow, Darjeeling",
+    "photos": [
+      {
+        "file": "pwd-bungalow-darjeeling.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-priyanka-kamarhati-municipality-holiday-ho": {
+    "name": "Hotel Priyanka (Kamarhati Municipality holiday home)",
+    "photos": [
+      {
+        "file": "hotel-priyanka-kamarhati-municipality-holiday-home.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "view-point-residency-kamarhati-municipality-holi": {
+    "name": "View Point Residency (Kamarhati Municipality holiday home)",
+    "photos": [
+      {
+        "file": "view-point-residency-kamarhati-municipality-holiday-hom.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "mangrove-guest-house-complex-henry-s-island": {
+    "name": "Mangrove Guest House Complex (Henry's Island)",
+    "photos": [
+      {
+        "file": "mangrove-guest-house-complex-henry-s-island-official-1.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "mangrove-guest-house-complex-henry-s-island-official-2.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "mangrove-guest-house-complex-henry-s-island-official-3.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "mangrove-guest-house-complex-henry-s-island-official-4.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "mangrove-complex-fb-1.jpg",
+        "rank": 1,
+        "source": "FB post photo, blue buildings, caption-confirmed"
+      },
+      {
+        "file": "mangrove-guest-house-complex-henry-s-island-official-5.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "mangrove-guest-house-complex-henry-s-island-official-6.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "mangrove-guest-house-complex-henry-s-island-official-7.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "mangrove-guest-house-henrys-island.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "mangrove-guest-house-complex-henry-s-island-official-8.jpg",
+        "rank": 3,
+        "source": "official"
+      }
+    ]
+  },
+  "sundari-guest-house-complex-henry-s-island-frese": {
+    "name": "Sundari Guest House Complex (Henry's Island / Fresergunj)",
+    "photos": [
+      {
+        "file": "sundari-guest-house-complex-henry-s-island-fresergunj.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "sundari-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M3 2026-12-31)"
+      },
+      {
+        "file": "sundari-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M3 2026-12-31)"
+      },
+      {
+        "file": "sundari-tourist-complex-henrys-island.jpg",
+        "rank": 1,
+        "source": "existing file, whole property"
+      },
+      {
+        "file": "sundari-complex-fb-1.jpg",
+        "rank": 1,
+        "source": "FB post photo, cottage rooms 103-104, caption-confirmed"
+      },
+      {
+        "file": "sundari-complex-fb-2.jpg",
+        "rank": 1,
+        "source": "FB post photo, cottage row, caption-confirmed"
+      },
+      {
+        "file": "sundari-complex-fb-office.jpg",
+        "rank": 2,
+        "source": "FB post photo, office/restaurant, caption-confirmed"
+      }
+    ]
+  },
+  "amrapali-guest-house-complex": {
+    "name": "Amrapali Guest House Complex",
+    "photos": [
+      {
+        "file": "amrapali-guest-house-complex-official-1.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "amrapali-guest-house-complex-official-2.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "amrapali-guest-house-complex-official-3.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "amrapali-eral-fb-1.jpg",
+        "rank": 1,
+        "source": "FB post photo, cottage No.4, caption-confirmed"
+      },
+      {
+        "file": "amrapali-eral-fb-2.jpg",
+        "rank": 1,
+        "source": "FB post photo, pond-side cottage/gazebo, caption-confirmed"
+      },
+      {
+        "file": "amrapali-guest-house-complex-official-4.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "amrapali-guest-house-complex-official-5.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "amrapali-guest-house-complex-official-6.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "amrapali-guest-house-complex.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "amrapali-guest-house-complex-official-7.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "amrapali-guest-house-complex-official-8.jpg",
+        "rank": 3,
+        "source": "official"
+      }
+    ]
+  },
+  "pwd-bungalow-madarihat": {
+    "name": "PWD Bungalow, Madarihat",
+    "photos": [
+      {
+        "file": "pwd-bungalow-madarihat.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "pwd-madarihat-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M3 2026-12-31)"
+      },
+      {
+        "file": "pwd-madarihat-gmaps-3.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance (night) (M3 2026-12-31)"
+      },
+      {
+        "file": "pwd-madarihat-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M3 2026-12-31)"
+      },
+      {
+        "file": "madarihat-pwd-ib-fb-1.jpg",
+        "rank": 1,
+        "source": "FB post photo, caption-labelled Madarihat PWD IB, whole property"
+      }
+    ]
+  },
+  "majumdar-niwas-dvc-guest-house": {
+    "name": "Majumdar Niwas (DVC Guest House)",
+    "photos": [
+      {
+        "file": "majumdar-niwas-fb-whole.jpg",
+        "rank": 1,
+        "source": "FB post photo, whole property on lake"
+      },
+      {
+        "file": "majumdar-niwas-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M3 2026-12-31)"
+      },
+      {
+        "file": "majumdar-niwas-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M3 2026-12-31)"
+      },
+      {
+        "file": "majumdar-niwas-fb-1.jpg",
+        "rank": 2,
+        "source": "FB post photo, entrance with signboard"
+      },
+      {
+        "file": "majumdar-niwas-fb-2.jpg",
+        "rank": 2,
+        "source": "FB post photo, bridge at dusk"
+      },
+      {
+        "file": "majumdar-niwas-dvc-guest-house-maithon.jpg",
+        "rank": 3,
+        "source": "existing"
+      },
+      {
+        "file": "majumdar-niwas-fb-3.jpg",
+        "rank": 3,
+        "source": "FB post photo, room window lake view"
+      },
+      {
+        "file": "majumdar-niwas-menu.jpg",
+        "rank": 3,
+        "source": "FB post photo, DVC Maithon food menu board with rates"
+      }
+    ]
+  },
+  "netarhat-dak-bangla": {
+    "name": "Netarhat Dak Bangla",
+    "photos": [
+      {
+        "file": "netarhat-dak-bangla.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "netarhat-dak-bangla-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign (M3 2026-12-31)"
+      }
+    ]
+  },
+  "pwd-rest-house-ernakulam": {
+    "name": "PWD Rest House, Ernakulam",
+    "photos": [
+      {
+        "file": "pwd-rest-house-ernakulam.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "pwd-ernakulam-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, entrance/street sign (M3 2026-12-31)"
+      },
+      {
+        "file": "pwd-ernakulam-gmaps-3.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/sign PWD REST HOUSE ERNAKULAM (M3 2026-12-31)"
+      },
+      {
+        "file": "pwd-ernakulam-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M3 2026-12-31)"
+      }
+    ]
+  },
+  "pwd-rest-house-munnar": {
+    "name": "PWD Rest House, Munnar",
+    "photos": [
+      {
+        "file": "pwd-munnar-fb-entrance.jpg",
+        "rank": 1,
+        "source": "FB post photo, entrance sign PWD Rest House Munnar"
+      },
+      {
+        "file": "pwd-munnar-gmaps-3.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M3 2026-12-31)"
+      },
+      {
+        "file": "pwd-munnar-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M3 2026-12-31)"
+      },
+      {
+        "file": "pwd-munnar-fb-whole.jpg",
+        "rank": 1,
+        "source": "FB post photo, whole building/parking, restaurant sign"
+      },
+      {
+        "file": "pwd-rest-house-munnar.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "pwd-munnar-fb-room.jpg",
+        "rank": 3,
+        "source": "FB post photo, room"
+      },
+      {
+        "file": "pwd-munnar-fb-bathroom.jpg",
+        "rank": 3,
+        "source": "FB post photo, bathroom basin"
+      }
+    ]
+  },
+  "pwd-inspection-bungalow-rest-house-thekkady": {
+    "name": "PWD Inspection Bungalow / Rest House, Thekkady",
+    "photos": [
+      {
+        "file": "pwd-inspection-bungalow-thekkady.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "pwd-rest-house-alappuzha": {
+    "name": "PWD Rest House, Alappuzha",
+    "photos": [
+      {
+        "file": "pwd-rest-house-alappuzha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "pwd-alappuzha-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M3 2026-12-31)"
+      },
+      {
+        "file": "pwd-alappuzha-gmaps-3.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/whole (M3 2026-12-31)"
+      },
+      {
+        "file": "pwd-alappuzha-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M3 2026-12-31)"
+      }
+    ]
+  },
+  "the-waves": {
+    "name": "The Waves",
+    "photos": [
+      {
+        "file": "the-waves-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "the-waves-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign WAVES (M3 2026-12-31)"
+      },
+      {
+        "file": "the-waves-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M3 2026-12-31)"
+      }
+    ]
+  },
+  "sandpiper-guest-house": {
+    "name": "Sandpiper Guest House",
+    "photos": [
+      {
+        "file": "sandpiper-guest-house-digha.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-mahamaya-dham": {
+    "name": "Hotel Mahamaya Dham",
+    "photos": [
+      {
+        "file": "hotel-mahamaya-dham-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-mahamaya-dham-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign (M3 2026-12-31)"
+      },
+      {
+        "file": "hotel-mahamaya-dham-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M3 2026-12-31)"
+      }
+    ]
+  },
+  "gulmohar-lodge": {
+    "name": "Gulmohar Lodge",
+    "photos": [
+      {
+        "file": "gulmohar-lodge-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "gulmohar-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign GULMOHAR LODGE (M3 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-prantik": {
+    "name": "Hotel Prantik",
+    "photos": [
+      {
+        "file": "hotel-prantik-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-prantik-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign PRANTIK (M3 2026-12-31)"
+      },
+      {
+        "file": "hotel-prantik-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M3 2026-12-31)"
+      }
+    ]
+  },
+  "basumati": {
+    "name": "Basumati",
+    "photos": [
+      {
+        "file": "basumati-new-digha.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "anandasadan-holiday-inn": {
+    "name": "Anandasadan Holiday Inn",
+    "photos": [
+      {
+        "file": "anandasadan-holiday-inn-digha.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "saikatshree-lodge": {
+    "name": "Saikatshree Lodge",
+    "photos": [
+      {
+        "file": "saikatshree-lodge-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "saikatshree-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/entrance (M4 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-swapnodeep-residency": {
+    "name": "Hotel Swapnodeep Residency",
+    "photos": [
+      {
+        "file": "hotel-swapnodeep-residency-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "swapnodeep-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M4 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-aishwarya": {
+    "name": "Hotel Aishwarya",
+    "photos": [
+      {
+        "file": "hotel-aishwarya-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-aishwarya-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/entrance sign (M4 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-sagarbela": {
+    "name": "Hotel Sagarbela",
+    "photos": [
+      {
+        "file": "hotel-sagarbela-digha.jpg",
+        "rank": 1,
+        "source": "existing file, whole property"
+      },
+      {
+        "file": "hotel-sagarbela-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M4 2026-12-31)"
+      },
+      {
+        "file": "hotel-sagar-bela-digha.jpg",
+        "rank": 3,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-swapnodeep": {
+    "name": "Hotel Swapnodeep",
+    "photos": [
+      {
+        "file": "hotel-swapnodeep-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-oasis": {
+    "name": "Hotel Oasis",
+    "photos": [
+      {
+        "file": "hotel-oasis-digha.jpg",
+        "rank": 3,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-oasis-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign OASIS (M4 2026-12-31)"
+      },
+      {
+        "file": "hotel-oasis-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M4 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-nandan": {
+    "name": "Hotel Nandan",
+    "photos": [
+      {
+        "file": "hotel-nandan-old-digha.jpg",
+        "rank": 3,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-nandan-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, entrance sign HOTEL NANDAN (M4 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-bharat": {
+    "name": "Hotel Bharat",
+    "photos": [
+      {
+        "file": "hotel-bharat-digha.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-bharat-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/entrance (M4 2026-12-31)"
+      }
+    ]
+  },
+  "santiniketan-guest-house": {
+    "name": "Santiniketan Guest House",
+    "photos": [
+      {
+        "file": "santiniketan-guest-house-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "santiniketan-guest-house-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M4 2026-12-31)"
+      },
+      {
+        "file": "santiniketan-guest-house-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M4 2026-12-31)"
+      }
+    ]
+  },
+  "pushpanjali": {
+    "name": "Pushpanjali",
+    "photos": [
+      {
+        "file": "pushpanjali-new-digha.jpg",
+        "rank": 3,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-sukanya": {
+    "name": "Hotel Sukanya",
+    "photos": [
+      {
+        "file": "hotel-sukanya-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-sukanya-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign Hotel Shivam Sundar & Sukanya (M4 2026-12-31)"
+      },
+      {
+        "file": "hotel-sukanya-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M4 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-arnab": {
+    "name": "Hotel Arnab",
+    "photos": [
+      {
+        "file": "hotel-arnab-digha.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-arnab-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/entrance (M4 2026-12-31)"
+      },
+      {
+        "file": "hotel-arnab-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M4 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-swapnapuri": {
+    "name": "Hotel Swapnapuri",
+    "photos": [
+      {
+        "file": "hotel-swapnapuri-digha.jpg",
+        "rank": 3,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-swapnapuri-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M4 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-piku-s": {
+    "name": "Hotel Piku's",
+    "photos": [
+      {
+        "file": "hotel-piku-s-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-pikus-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign The Piku's (M4 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-surf-ride": {
+    "name": "Hotel Surf Ride",
+    "photos": [
+      {
+        "file": "hotel-surf-ride-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-surf-ride-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign (M4 2026-12-31)"
+      },
+      {
+        "file": "hotel-surf-ride-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M4 2026-12-31)"
+      }
+    ]
+  },
+  "sonar-tori": {
+    "name": "Sonar Tori",
+    "photos": [
+      {
+        "file": "sonar-tori-digha.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "sonar-tori-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, sign/entrance SONAR TORI (M5 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-priyadarshini": {
+    "name": "Hotel Priyadarshini",
+    "photos": [
+      {
+        "file": "hotel-priyadarshini-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-priyadarshini-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign HOTEL PRIYADARSHINI night (M5 2026-12-31)"
+      },
+      {
+        "file": "hotel-priyadarshini-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M5 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-satabdi": {
+    "name": "Hotel Satabdi",
+    "photos": [
+      {
+        "file": "hotel-satabdi-exterior.jpg",
+        "rank": 1,
+        "source": "official site gallery"
+      },
+      {
+        "file": "hotel-satabdi-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign HOTEL SATBDI, letterbox bars cropped (M5 2026-12-31)"
+      },
+      {
+        "file": "hotel-satabdi-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M5 2026-12-31)"
+      },
+      {
+        "file": "hotel-satabdi-entrance.jpg",
+        "rank": 2,
+        "source": "official site gallery"
+      },
+      {
+        "file": "hotel-satabdi-night.jpg",
+        "rank": 2,
+        "source": "official site gallery"
+      },
+      {
+        "file": "hotel-satabdi-room.jpg",
+        "rank": 3,
+        "source": "official site gallery"
+      },
+      {
+        "file": "hotel-satabdi-digha.jpg",
+        "rank": 3,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-basant-priya": {
+    "name": "Hotel Basant Priya",
+    "photos": [
+      {
+        "file": "hotel-basant-priya-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-taj-mahal": {
+    "name": "Hotel Taj Mahal",
+    "photos": [
+      {
+        "file": "hotel-taj-mahal-digha.jpg",
+        "rank": 3,
+        "source": "existing"
+      }
+    ]
+  },
+  "amrita-hotel": {
+    "name": "Amrita Hotel",
+    "photos": [
+      {
+        "file": "amrita-hotel-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "amrita-hotel-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property night (M5 2026-12-31)"
+      },
+      {
+        "file": "amrita-hotel-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M5 2026-12-31)"
+      }
+    ]
+  },
+  "golden-coast": {
+    "name": "Golden Coast",
+    "photos": [
+      {
+        "file": "golden-coast-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "tulika": {
+    "name": "Tulika",
+    "photos": [
+      {
+        "file": "tulika-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-tulika-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M5 2026-12-31)"
+      },
+      {
+        "file": "hotel-tulika-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M5 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-new-amrita": {
+    "name": "Hotel New Amrita",
+    "photos": [
+      {
+        "file": "hotel-new-amrita-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-new-amrita-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property night (M5 2026-12-31)"
+      },
+      {
+        "file": "hotel-new-amrita-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M5 2026-12-31)"
+      }
+    ]
+  },
+  "nayantara": {
+    "name": "Nayantara",
+    "photos": [
+      {
+        "file": "nayantara-digha.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "new-samrat": {
+    "name": "New Samrat",
+    "photos": [
+      {
+        "file": "new-samrat-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign daytime (M5 2026-12-31)"
+      },
+      {
+        "file": "new-samrat-digha.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "new-samrat-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M5 2026-12-31)"
+      }
+    ]
+  },
+  "abasarika": {
+    "name": "Abasarika",
+    "photos": [
+      {
+        "file": "abasarika-digha.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "riddhi-siddhi-residency": {
+    "name": "Riddhi Siddhi Residency",
+    "photos": [
+      {
+        "file": "riddhi-siddhi-residency-darjeeling.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "riddhi-siddhi-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property night (M5 2026-12-31)"
+      },
+      {
+        "file": "riddhi-siddhi-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M5 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-mount-view": {
+    "name": "Hotel Mount View",
+    "photos": [
+      {
+        "file": "hotel-mount-view-darjeeling.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "shrestha-lodge-h-d-lama-road-listing": {
+    "name": "Shrestha Lodge (H.D. Lama Road listing)",
+    "photos": [
+      {
+        "file": "shrestha-lodge-darjeeling.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-sonali": {
+    "name": "Hotel Sonali",
+    "photos": [
+      {
+        "file": "hotel-sonali-darjeeling.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-sonali-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance sign HOTEL SONALI (M5 2026-12-31)"
+      },
+      {
+        "file": "hotel-sonali-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M5 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-siddharth": {
+    "name": "Hotel Siddharth",
+    "photos": [
+      {
+        "file": "hotel-siddharth-darjeeling.jpg",
+        "rank": 3,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-mayfair": {
+    "name": "Hotel Mayfair",
+    "photos": [
+      {
+        "file": "hotel-mayfair-darjeeling.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "alpine-hotel": {
+    "name": "Alpine Hotel",
+    "photos": [
+      {
+        "file": "alpine-hotel-darjeeling.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "alpine-hotel-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance (M5 2026-12-31)"
+      },
+      {
+        "file": "alpine-hotel-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M5 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-singalila": {
+    "name": "Hotel Singalila",
+    "photos": [
+      {
+        "file": "hotel-singalila-darjeeling.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "hotel-singalila-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign SINGALILA RETREAT, 640px (M5 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-pema": {
+    "name": "Hotel Pema",
+    "photos": [
+      {
+        "file": "hotel-pema-darjeeling.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-golden-leaf": {
+    "name": "Hotel Golden Leaf",
+    "photos": [
+      {
+        "file": "hotel-golden-leaf-darjeeling.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-birdie-s-nest": {
+    "name": "Hotel Birdie's Nest",
+    "photos": [
+      {
+        "file": "hotel-birdies-nest-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, lane/entrance sign (M5 2026-12-31)"
+      },
+      {
+        "file": "hotel-birdie-s-nest-darjeeling.jpg",
+        "rank": 3,
+        "source": "existing"
+      }
+    ]
+  },
+  "swapnadeep": {
+    "name": "Swapnadeep",
+    "photos": [
+      {
+        "file": "swapnadeep-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance sign HOTEL SWAPNO DEEP, PNG converted (M6 2026-12-31)"
+      },
+      {
+        "file": "swapnadeep-darjeeling.jpg",
+        "rank": 3,
+        "source": "existing"
+      }
+    ]
+  },
+  "shrestha-lodge-laden-road-listing": {
+    "name": "Shrestha Lodge (Laden Road listing)",
+    "photos": [
+      {
+        "file": "shrestha-lodge-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M6 2026-12-31)"
+      },
+      {
+        "file": "shrestha-lodge-darjeeling.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "shrestha-lodge-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M6 2026-12-31)"
+      }
+    ]
+  },
+  "snow-hill": {
+    "name": "Snow Hill",
+    "photos": [
+      {
+        "file": "snow-hill-darjeeling.jpg",
+        "rank": 3,
+        "source": "existing"
+      }
+    ]
+  },
+  "crystal-palace": {
+    "name": "Crystal Palace",
+    "photos": [
+      {
+        "file": "crystal-palace-darjeeling.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "crystal-palace-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign HOTEL CRYSTAL PALACE, 640px (M6 2026-12-31)"
+      }
+    ]
+  },
+  "shimla-kalibari-guest-house": {
+    "name": "Shimla Kalibari Guest House",
+    "photos": [
+      {
+        "file": "shimla-kalibari-guest-house.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "ramakrishna-mission-guest-house-shillong": {
+    "name": "Ramakrishna Mission Guest House, Shillong",
+    "photos": [
+      {
+        "file": "ramakrishna-mission-guest-house-shillong.jpg",
+        "rank": 3,
+        "source": "existing"
+      }
+    ]
+  },
+  "ramakrishna-math-guest-house-puri": {
+    "name": "Ramakrishna Math Guest House, Puri",
+    "photos": [
+      {
+        "file": "ramakrishna-math-guest-house-puri.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "ramakrishna-puri-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, gate/entrance (M6 2026-12-31)"
+      }
+    ]
+  },
+  "ramakrishna-math-guest-house-bolpur-shantiniketa": {
+    "name": "Ramakrishna Math Guest House, Bolpur–Shantiniketan",
+    "photos": [
+      {
+        "file": "ramakrishna-math-guest-house-bolpur-shantiniketan.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "king-stone-kamarhati-municipality-holiday-home": {
+    "name": "King Stone (Kamarhati Municipality holiday home)",
+    "photos": [
+      {
+        "file": "king-stone-pelling.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "dafla-gang-kamarhati-municipality-holiday-home": {
+    "name": "Dafla Gang (Kamarhati Municipality holiday home)",
+    "photos": [
+      {
+        "file": "dafla-gang-pelling.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "rabon-valley-kamarhati-municipality-holiday-home": {
+    "name": "Rabon Valley (Kamarhati Municipality holiday home)",
+    "photos": [
+      {
+        "file": "rabon-valley-ravangla.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "lav-kush-kamarhati-municipality-holiday-home": {
+    "name": "Lav-Kush (Kamarhati Municipality holiday home)",
+    "photos": [
+      {
+        "file": "lav-kush-delhi.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "jagannath-villa": {
+    "name": "Jagannath Villa",
+    "photos": [
+      {
+        "file": "jagannath-villa-puri.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "jagannath-villa-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M6 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-sonar-kella": {
+    "name": "Hotel Sonar Kella",
+    "photos": [
+      {
+        "file": "hotel-sonar-kella-puri.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "sonar-kella-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property promo graphic with text (M6 2026-12-31)"
+      }
+    ]
+  },
+  "sea-view": {
+    "name": "Sea View",
+    "photos": [
+      {
+        "file": "sea-view-puri.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "sea-view-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign SEA VIEW HOTEL, PNG converted, black frame cropped (M6 2026-12-31)"
+      }
+    ]
+  },
+  "the-lord": {
+    "name": "The Lord",
+    "photos": [
+      {
+        "file": "the-lord-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M6 2026-12-31)"
+      },
+      {
+        "file": "the-lord-puri.jpg",
+        "rank": 3,
+        "source": "existing"
+      }
+    ]
+  },
+  "bani-bhawan": {
+    "name": "Bani Bhawan",
+    "photos": [
+      {
+        "file": "bani-bhawan-puri.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-anuradha": {
+    "name": "Hotel Anuradha",
+    "photos": [
+      {
+        "file": "hotel-anuradha-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, entrance sign HOTEL ANURADHA (M6 2026-12-31)"
+      },
+      {
+        "file": "hotel-anuradha-puri.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "nani-niketan": {
+    "name": "Nani Niketan",
+    "photos": [
+      {
+        "file": "nani-niketan-puri.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-sagar-bela": {
+    "name": "Hotel Sagar Bela",
+    "photos": [
+      {
+        "file": "hotel-sagar-bela-puri.jpg",
+        "rank": 3,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-samudra": {
+    "name": "Hotel Samudra",
+    "photos": [
+      {
+        "file": "hotel-samudra-puri.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-sea-gull": {
+    "name": "Hotel Sea Gull",
+    "photos": [
+      {
+        "file": "hotel-sea-gull-puri.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-pushpak": {
+    "name": "Hotel Pushpak",
+    "photos": [
+      {
+        "file": "hotel-pushpak-puri.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-niladri": {
+    "name": "Hotel Niladri",
+    "photos": [
+      {
+        "file": "hotel-niladri-puri.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-raj": {
+    "name": "Hotel Raj",
+    "photos": [
+      {
+        "file": "hotel-raj-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign HOTEL RAJ (M6 2026-12-31)"
+      },
+      {
+        "file": "hotel-raj-puri.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-holiday-resort": {
+    "name": "Hotel Holiday Resort",
+    "photos": [
+      {
+        "file": "hotel-holiday-resort-puri.jpg",
+        "rank": 3,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-shree-hari": {
+    "name": "Hotel Shree Hari",
+    "photos": [
+      {
+        "file": "hotel-shree-hari-puri.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-sea-palace": {
+    "name": "Hotel Sea Palace",
+    "photos": [
+      {
+        "file": "hotel-sea-palace-puri.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "hotel-golden-beach": {
+    "name": "Hotel Golden Beach",
+    "photos": [
+      {
+        "file": "hotel-golden-beach-puri.jpg",
+        "rank": 2,
+        "source": "existing"
+      }
+    ]
+  },
+  "rasikbill-eco-tourism-centre": {
+    "name": "Rasikbill Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "wbfdc-rasikbill-eco-tourism-centre.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "malangi-lodge": {
+    "name": "Malangi Lodge",
+    "photos": [
+      {
+        "file": "wbfdc-malangi-lodge.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "malangi-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M7 2026-12-31)"
+      }
+    ]
+  },
+  "mendabari-jungle-lodge": {
+    "name": "Mendabari Jungle Lodge",
+    "photos": [
+      {
+        "file": "wbfdc-mendabari-jungle-lodge.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "mendabari-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property stilt cottage (M7 2026-12-31)"
+      }
+    ]
+  },
+  "panjhora-eco-tourism-centre": {
+    "name": "Panjhora Eco-Tourism Centre",
+    "photos": [
+      {
+        "file": "panjhora-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property cottages (M7 2026-12-31)"
+      },
+      {
+        "file": "wbfdc-panjhora-eco-tourism-centre.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "dhupjhora-elephant-camp": {
+    "name": "Dhupjhora Elephant Camp",
+    "photos": [
+      {
+        "file": "dhupjhora-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property stilt cottages (M7 2026-12-31)"
+      },
+      {
+        "file": "wbfdc-dhupjhora-elephant-camp.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "kalipur-eco-village": {
+    "name": "Kalipur Eco Village",
+    "photos": [
+      {
+        "file": "wbfdc-kalipur-eco-village.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "kalipur-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property cottages (M7 2026-12-31)"
+      }
+    ]
+  },
+  "lataguri-hornbill-nest": {
+    "name": "Lataguri Hornbill Nest",
+    "photos": [
+      {
+        "file": "wbfdc-lataguri-hornbill-nest.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "murti-banani-eco-tourism-centre": {
+    "name": "Murti (Banani) Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "wbfdc-murti-banani-eco-tourism-centre.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "neora-jungle-camp": {
+    "name": "Neora Jungle Camp",
+    "photos": [
+      {
+        "file": "neora-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M7 2026-12-31)"
+      },
+      {
+        "file": "wbfdc-neora-jungle-camp.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "rhino-camp": {
+    "name": "Rhino Camp",
+    "photos": [
+      {
+        "file": "wbfdc-rhino-camp.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "rhino-camp-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property cottage, portrait (M7 2026-12-31)"
+      }
+    ]
+  },
+  "gorubathan-eco-tourism-centre": {
+    "name": "Gorubathan Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "wbfdc-gorubathan-eco-tourism-centre.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "jholung-river-camp": {
+    "name": "Jholung River Camp",
+    "photos": [
+      {
+        "file": "wbfdc-jholung-river-camp.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "jholung-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, bridge/grounds, cottage distant (M7 2026-12-31)"
+      }
+    ]
+  },
+  "kalimpong-sailabash-eco-tourism-centre": {
+    "name": "Kalimpong - Sailabash Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "wbfdc-kalimpong-sailabash-eco-tourism-centre.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "lava-eco-tourism-centre": {
+    "name": "Lava Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "wbfdc-lava-eco-tourism-centre.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "lolegaon-eco-tourism-centre": {
+    "name": "Lolegaon Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "wbfdc-lolegaon-eco-tourism-centre.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "mouchuki-camp": {
+    "name": "Mouchuki Camp",
+    "photos": [
+      {
+        "file": "wbfdc-mouchuki-camp.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "paren-eco-tourism-centre": {
+    "name": "Paren Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "wbfdc-paren-eco-tourism-centre.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "suntaleykhola-river-camp": {
+    "name": "Suntaleykhola River Camp",
+    "photos": [
+      {
+        "file": "suntaleykhola-river-camp-official-1.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "suntaleykhola-river-camp-official-2.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "wbfdc-suntaleykhola-river-camp.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "suntaleykhola-river-camp-official-3.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "suntaleykhola-river-camp-official-4.jpg",
+        "rank": 3,
+        "source": "official"
+      }
+    ]
+  },
+  "lepchajagat-eco-tourism-centre": {
+    "name": "Lepchajagat Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "wbfdc-lepchajagat-eco-tourism-centre.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "garchumuk-eco-tourism-centre": {
+    "name": "Garchumuk Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "garchumuk-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M7 2026-12-31)"
+      },
+      {
+        "file": "wbfdc-garchumuk-eco-tourism-centre.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "garpanchkot-prakriti-bhraman-kendra": {
+    "name": "Garpanchkot Prakriti Bhraman Kendra",
+    "photos": [
+      {
+        "file": "wbfdc-garpanchkot-prakriti-bhraman-kendra.jpg",
+        "rank": 1,
+        "source": "existing"
+      }
+    ]
+  },
+  "sonajhuri-prokriti-bhraman-kendra": {
+    "name": "Sonajhuri Prokriti Bhraman Kendra",
+    "photos": [
+      {
+        "file": "sonajhuri-prokriti-bhraman-kendra-official-1.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "sonajhuri-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance sign/steps (M7 2026-12-31)"
+      },
+      {
+        "file": "wbfdc-sonajhuri-prokriti-bhraman-kendra.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "sonajhuri-prokriti-bhraman-kendra-official-2.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "sonajhuri-prokriti-bhraman-kendra-official-3.jpg",
+        "rank": 3,
+        "source": "official"
+      }
+    ]
+  },
+  "susunia-eco-tourism-centre": {
+    "name": "Susunia Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "wbfdc-susunia-eco-tourism-centre.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "susunia-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M7 2026-12-31)"
+      }
+    ]
+  },
+  "jhargram-prakriti-porjoton-kendra": {
+    "name": "Jhargram Prakriti Porjoton Kendra",
+    "photos": [
+      {
+        "file": "wbfdc-jhargram-prakriti-porjoton-kendra.jpg",
+        "rank": 1,
+        "source": "existing"
+      },
+      {
+        "file": "jhargram-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, grounds/cottages at night (M7 2026-12-31)"
+      },
+      {
+        "file": "prakriti-paryatan-jhargram-fb-whole.jpg",
+        "rank": 1,
+        "source": "FB post photo, whole property, caption-confirmed"
+      }
+    ]
+  },
+  "tajpur-prokriti-porjoton-kendra": {
+    "name": "Tajpur Prokriti Porjoton Kendra",
+    "photos": [
+      {
+        "file": "tajpur-prokriti-porjoton-kendra-official-1.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "tajpur-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M7 2026-12-31)"
+      },
+      {
+        "file": "wbfdc-tajpur-prokriti-porjoton-kendra.jpg",
+        "rank": 2,
+        "source": "existing"
+      },
+      {
+        "file": "tajpur-prokriti-porjoton-kendra-official-2.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "tajpur-prokriti-porjoton-kendra-official-3.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "tajpur-prokriti-porjoton-kendra-official-4.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "tajpur-prokriti-porjoton-kendra-official-5.jpg",
+        "rank": 3,
+        "source": "official"
+      }
+    ]
+  },
+  "bolpur-nic-eco-tourism-centre": {
+    "name": "Bolpur NIC Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "bolpur-nic-eco-tourism-centre-official-1.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "bolpur-eco-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property entrance (M7 2026-12-31)"
+      },
+      {
+        "file": "bolpur-nic-eco-tourism-centre-official-2.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "bolpur-nic-eco-tourism-centre-official-3.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "bolpur-nic-eco-tourism-centre-official-4.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "bolpur-nic-eco-tourism-centre-official-5.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "bolpur-nic-eco-tourism-centre-official-6.jpg",
+        "rank": 3,
+        "source": "official"
+      }
+    ]
+  },
+  "chatakpur-eco-tourism-centre": {
+    "name": "Chatakpur Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "chatakpur-eco-tourism-centre-official-1.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "chatakpur-eco-tourism-centre-official-2.jpg",
+        "rank": 2,
+        "source": "official"
+      }
+    ]
+  },
+  "hatibari-prakriti-parjatan-kendra": {
+    "name": "Hatibari Prakriti Parjatan Kendra",
+    "photos": [
+      {
+        "file": "hatibari-prakriti-parjatan-kendra-official-1.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "hatibari-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M7 2026-12-31)"
+      },
+      {
+        "file": "hatibari-prakriti-parjatan-kendra-official-2.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "hatibari-fb-whole.jpg",
+        "rank": 1,
+        "source": "FB post photo, whole property, caption-confirmed"
+      },
+      {
+        "file": "hatibari-prakriti-parjatan-kendra-official-3.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "hatibari-prakriti-parjatan-kendra-official-4.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "hatibari-fb-room.jpg",
+        "rank": 3,
+        "source": "FB post photo, AC double room"
+      }
+    ]
+  },
+  "lataguri-eco-tourism-centre": {
+    "name": "Lataguri Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "lataguri-eco-tourism-centre-official-1.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "lataguri-eco-tourism-centre-official-3.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "lataguri-eco-tourism-centre-official-2.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "lataguri-eco-tourism-centre-official-5.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "lataguri-eco-tourism-centre-official-4.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "lataguri-eco-tourism-centre-official-6.jpg",
+        "rank": 3,
+        "source": "official"
+      }
+    ]
+  },
+  "murti-eco-cottage": {
+    "name": "Murti Eco Cottage",
+    "photos": [
+      {
+        "file": "murti-eco-cottage-official-1.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "murti-eco-cottage-official-2.jpg",
+        "rank": 2,
+        "source": "official"
+      }
+    ]
+  },
+  "samsing-eco-tourism-centre": {
+    "name": "Samsing Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "samsing-eco-tourism-centre-official-1.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "samsing-eco-tourism-centre-official-2.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "samsing-eco-tourism-centre-official-3.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "samsing-eco-tourism-centre-official-4.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "samsing-eco-tourism-centre-official-5.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "samsing-eco-tourism-centre-official-6.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "samsing-eco-tourism-centre-official-7.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "samsing-eco-tourism-centre-official-8.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "samsing-eco-tourism-centre-official-9.jpg",
+        "rank": 3,
+        "source": "official"
+      }
+    ]
+  },
+  "suntaleykhola-eco-tourism-centre": {
+    "name": "Suntaleykhola Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "suntaleykhola-eco-tourism-centre-official-1.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "suntaleykhola-eco-tourism-centre-official-3.jpg",
+        "rank": 1,
+        "source": "official"
+      },
+      {
+        "file": "suntaleykhola-eco-tourism-centre-official-2.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "suntaleykhola-eco-tourism-centre-official-4.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "suntaleykhola-eco-tourism-centre-official-5.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "suntaleykhola-eco-tourism-centre-official-6.jpg",
+        "rank": 2,
+        "source": "official"
+      },
+      {
+        "file": "suntaleykhola-eco-tourism-centre-official-7.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "suntaleykhola-eco-tourism-centre-official-8.jpg",
+        "rank": 3,
+        "source": "official"
+      },
+      {
+        "file": "suntaleykhola-eco-tourism-centre-official-9.jpg",
+        "rank": 3,
+        "source": "official"
+      }
+    ]
+  },
+  "moti-lodge": {
+    "name": "Moti Lodge",
+    "photos": [
+      {
+        "file": "moti-lodge-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/sign MOTI LODGE (M4 2026-12-31)"
+      },
+      {
+        "file": "moti-lodge-web-1.jpg",
+        "rank": 1,
+        "source": "Google Maps"
+      },
+      {
+        "file": "moti-lodge-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M4 2026-12-31)"
+      }
+    ]
+  },
+  "pwd-inspection-bungalow-chalsa": {
+    "name": "PWD Inspection Bungalow, Chalsa",
+    "photos": [
+      {
+        "file": "chalsa-pwd-ib-fb-1.jpg",
+        "rank": 2,
+        "source": "FB post photo, entrance/driveway with PWD Chalsa signboard"
+      },
+      {
+        "file": "pwd-chalsa-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M3 2026-12-31)"
+      },
+      {
+        "file": "pwd-chalsa-gmaps-3.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/gate sign Inspection Bungalow (M3 2026-12-31)"
+      },
+      {
+        "file": "pwd-chalsa-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M3 2026-12-31)"
+      }
+    ]
+  },
+  "pwd-inspection-bungalow-peshok": {
+    "name": "PWD Inspection Bungalow, Peshok",
+    "photos": [
+      {
+        "file": "peshok-pwd-ib-fb-2.jpg",
+        "rank": 1,
+        "source": "FB post photo, cottages row/drive, whole property"
+      },
+      {
+        "file": "peshok-pwd-ib-fb-3.jpg",
+        "rank": 2,
+        "source": "FB post photo, main entrance porch"
+      },
+      {
+        "file": "peshok-pwd-ib-fb-sign.jpg",
+        "rank": 3,
+        "source": "FB post photo, PWD Peshok signboards"
+      }
+    ]
+  },
+  "sharad-sadan": {
+    "name": "Sharad Sadan",
+    "photos": [
+      {
+        "file": "sharad-sadan-fb-1.jpg",
+        "rank": 3,
+        "source": "FB post photo, reception with Sarat Sadan sign"
+      },
+      {
+        "file": "sharad-sadan-fb-2.jpg",
+        "rank": 3,
+        "source": "FB post photo, dormitory"
+      },
+      {
+        "file": "sharad-sadan-fb-3.jpg",
+        "rank": 3,
+        "source": "FB post photo, bathroom"
+      },
+      {
+        "file": "sharad-sadan-fb-4.jpg",
+        "rank": 3,
+        "source": "FB post photo, double AC room"
+      },
+      {
+        "file": "sharad-sadan-fb-5.jpg",
+        "rank": 3,
+        "source": "FB post photo, dining area"
+      }
+    ]
+  },
+  "nalban-food-park": {
+    "name": "Nalban Food Park",
+    "photos": [
+      {
+        "file": "nalban-food-park-official-1.jpg",
+        "rank": 1,
+        "source": "official WBSFDC site, official, cottage whole"
+      },
+      {
+        "file": "nalban-food-park-gmaps-2.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/approach (M2 2026-12-31)"
+      },
+      {
+        "file": "nalban-food-park-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/sign NALBAN FOOD PARK (M2 2026-12-31)"
+      },
+      {
+        "file": "nalban-food-park-gmaps-3.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, restaurant interior (M2 2026-12-31)"
+      },
+      {
+        "file": "nalban-food-park-official-2.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official, cottage room"
+      },
+      {
+        "file": "nalban-food-park-official-3.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official, cottage room"
+      },
+      {
+        "file": "nalban-food-park-official-4.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official, cottage room"
+      }
+    ]
+  },
+  "oceana-guest-house-complex-i": {
+    "name": "Oceana Guest House Complex I",
+    "photos": [
+      {
+        "file": "oceana-guest-house-complex-i-official-1.jpg",
+        "rank": 1,
+        "source": "official WBSFDC site, official, building and garden"
+      },
+      {
+        "file": "oceana-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (shared I+II complex) (M2 2026-12-31)"
+      },
+      {
+        "file": "oceana-gmaps-3.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/sign OCEANA (shared I+II) (M2 2026-12-31)"
+      },
+      {
+        "file": "oceana-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (shared I+II complex) (M2 2026-12-31)"
+      },
+      {
+        "file": "oceana-guest-house-complex-i-official-2.jpg",
+        "rank": 1,
+        "source": "official WBSFDC site, official, driveway and buildings"
+      },
+      {
+        "file": "oceana-guest-house-complex-i-official-3.jpg",
+        "rank": 2,
+        "source": "official WBSFDC site, official, grounds"
+      },
+      {
+        "file": "oceana-guest-house-complex-i-official-4.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official, garden"
+      }
+    ]
+  },
+  "oceana-guest-house-complex-ii": {
+    "name": "Oceana Guest House Complex II",
+    "photos": [
+      {
+        "file": "oceana-guest-house-complex-ii-official-1.jpg",
+        "rank": 1,
+        "source": "official WBSFDC site, official, building side"
+      },
+      {
+        "file": "oceana-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (shared I+II complex) (M2 2026-12-31)"
+      },
+      {
+        "file": "oceana-gmaps-3.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/sign OCEANA (shared I+II) (M2 2026-12-31)"
+      },
+      {
+        "file": "oceana-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (shared I+II complex) (M2 2026-12-31)"
+      },
+      {
+        "file": "oceana-guest-house-complex-ii-official-2.jpg",
+        "rank": 2,
+        "source": "official WBSFDC site, official, entrance gate"
+      }
+    ]
+  },
+  "old-digha-bungalow-i": {
+    "name": "Old Digha Bungalow I",
+    "photos": [
+      {
+        "file": "old-digha-bungalow-i-official-1.jpg",
+        "rank": 1,
+        "source": "official WBSFDC site, official, whole bungalow"
+      }
+    ]
+  },
+  "old-digha-bungalow-ii": {
+    "name": "Old Digha Bungalow II",
+    "photos": [
+      {
+        "file": "old-digha-bungalow-ii-official-1.jpg",
+        "rank": 1,
+        "source": "official WBSFDC site, official, whole bungalow"
+      },
+      {
+        "file": "old-digha-bungalow-2-gmaps-3.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M2 2026-12-31)"
+      },
+      {
+        "file": "old-digha-bungalow-2-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/gate (M2 2026-12-31)"
+      },
+      {
+        "file": "old-digha-bungalow-2-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M2 2026-12-31)"
+      },
+      {
+        "file": "old-digha-bungalow-ii-official-2.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official, dormitory room"
+      },
+      {
+        "file": "old-digha-bungalow-ii-official-3.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official, bathroom"
+      }
+    ]
+  },
+  "matshyagandha-guest-house": {
+    "name": "Matshyagandha Guest House",
+    "photos": [
+      {
+        "file": "matshyagandha-guest-house-official-1.jpg",
+        "rank": 1,
+        "source": "official WBSFDC site, official, whole building"
+      },
+      {
+        "file": "matshyagandha-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M2 2026-12-31)"
+      },
+      {
+        "file": "matshyagandha-gmaps-3.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance/lobby (M2 2026-12-31)"
+      },
+      {
+        "file": "matshyagandha-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M2 2026-12-31)"
+      },
+      {
+        "file": "matshyagandha-guest-house-official-2.jpg",
+        "rank": 1,
+        "source": "official WBSFDC site, official, whole building"
+      },
+      {
+        "file": "matshyagandha-guest-house-official-3.jpg",
+        "rank": 2,
+        "source": "official WBSFDC site, official, building at night"
+      }
+    ]
+  },
+  "krishnabandh-guest-house-complex": {
+    "name": "Krishnabandh Guest House Complex",
+    "photos": [
+      {
+        "file": "krishnabandh-guest-house-complex-official-1.jpg",
+        "rank": 1,
+        "source": "official WBSFDC site, official, whole complex"
+      },
+      {
+        "file": "krishnabandh-gmaps-2.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M2 2026-12-31)"
+      },
+      {
+        "file": "krishnabandh-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, grounds/pavilion (M2 2026-12-31)"
+      },
+      {
+        "file": "krishnabandh-guest-house-complex-official-2.jpg",
+        "rank": 2,
+        "source": "official WBSFDC site, official, building and sit-out"
+      },
+      {
+        "file": "krishnabandh-guest-house-complex-official-3.jpg",
+        "rank": 2,
+        "source": "official WBSFDC site, official, cottage"
+      }
+    ]
+  },
+  "giriraj-guest-house-complex": {
+    "name": "Giriraj Guest House Complex",
+    "photos": [
+      {
+        "file": "giriraj-guest-house-complex-official-1.jpg",
+        "rank": 2,
+        "source": "official WBSFDC site, official, balcony and Hill Cart Road view"
+      },
+      {
+        "file": "giriraj-guest-house-complex-official-2.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official, room"
+      },
+      {
+        "file": "giriraj-guest-house-complex-official-3.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official, AC room"
+      }
+    ]
+  },
+  "petuaghat-guest-house": {
+    "name": "Petuaghat Guest House",
+    "photos": [
+      {
+        "file": "petuaghat-guest-house-official-1.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official gallery, room"
+      },
+      {
+        "file": "petuaghat-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property/entrance (M2 2026-12-31)"
+      },
+      {
+        "file": "petuaghat-guest-house-official-2.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official gallery, room"
+      },
+      {
+        "file": "petuaghat-guest-house-official-3.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official gallery, room"
+      },
+      {
+        "file": "petuaghat-guest-house-official-4.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official gallery, room"
+      }
+    ]
+  },
+  "digha-lake-bungalow": {
+    "name": "Digha Lake Bungalow",
+    "photos": [
+      {
+        "file": "digha-lake-bungalow-official-1.jpg",
+        "rank": 1,
+        "source": "official WBSFDC site, official, building front"
+      },
+      {
+        "file": "digha-lake-bungalow-official-2.jpg",
+        "rank": 2,
+        "source": "official WBSFDC site, official, lake view"
+      },
+      {
+        "file": "digha-lake-bungalow-official-3.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official, room"
+      },
+      {
+        "file": "digha-lake-bungalow-official-4.jpg",
+        "rank": 3,
+        "source": "official WBSFDC site, official, room"
+      }
+    ]
+  },
+  "anindita-holiday-home": {
+    "name": "Anindita Holiday Home",
+    "photos": [
+      {
+        "file": "anindita-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M3 2026-12-31)"
+      },
+      {
+        "file": "anindita-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M3 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-indradeb": {
+    "name": "Hotel Indradeb",
+    "photos": [
+      {
+        "file": "hotel-indradeb-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, entrance (M4 2026-12-31)"
+      },
+      {
+        "file": "hotel-indradeb-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M4 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-tirupati": {
+    "name": "Hotel Tirupati",
+    "photos": [
+      {
+        "file": "hotel-tirupati-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, entrance sign NEW TIRUPATI GUEST HOUSE (M5 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-soumitra": {
+    "name": "Hotel Soumitra",
+    "photos": [
+      {
+        "file": "hotel-soumitra-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, street/entrance (M5 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-crystal": {
+    "name": "Hotel Crystal",
+    "photos": [
+      {
+        "file": "hotel-crystal-gmaps-1.jpg",
+        "rank": 2,
+        "source": "Google Maps photo, entrance sign HOTEL CRYSTAL (M5 2026-12-31)"
+      },
+      {
+        "file": "hotel-crystal-gmaps-2.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M5 2026-12-31)"
+      }
+    ]
+  },
+  "green-hills-kamarhati-municipality-holiday-home": {
+    "name": "Green Hills (Kamarhati Municipality holiday home)",
+    "photos": [
+      {
+        "file": "green-hills-gmaps-1.jpg",
+        "rank": 3,
+        "source": "Google Maps photo, room (M6 2026-12-31)"
+      }
+    ]
+  },
+  "ratnakar": {
+    "name": "Ratnakar",
+    "photos": [
+      {
+        "file": "ratnakar-gmaps-1.jpg",
+        "rank": 1,
+        "source": "Google Maps photo, whole property (M6 2026-12-31)"
+      }
+    ]
+  },
+  "mirik-eco-tourism-centre": {
+    "name": "Mirik Eco Tourism Centre",
+    "photos": [
+      {
+        "file": "mirik-eco-tourism-centre-hunt-1.jpg",
+        "rank": 1,
+        "source": "WBFDC official gallery whole property (hunt 2026-12-31)"
+      }
+    ]
+  },
+  "hotel-himalaya": {
+    "name": "Hotel Himalaya",
+    "photos": [
+      {
+        "file": "hotel-himalaya-darjeeling-hunt-1.jpg",
+        "rank": 1,
+        "source": "whole building, Himalaya Bhawan/Benfish signage R.N. Sinha Road (hunt 2026-12-31)"
+      }
+    ]
+  },
+  "pwd-inspection-bungalow-bolpur": {
+    "name": "PWD Inspection Bungalow, Bolpur",
+    "photos": [
+      {
+        "file": "pwd-bolpur-browserhunt-1.jpg",
+        "rank": 1,
+        "source": "whole property building/drive (browser hunt Google Maps 2026-12-31)"
+      },
+      {
+        "file": "pwd-bolpur-browserhunt-2.jpg",
+        "rank": 2,
+        "source": "garden grounds (browser hunt Google Maps 2026-12-31)"
+      }
+    ]
+  },
+  "jagadish-guest-house": {
+    "name": "Jagadish Guest House",
+    "photos": [
+      {
+        "file": "jagadish-guest-house-browserhunt-1.jpg",
+        "rank": 1,
+        "source": "whole property (browser hunt Google Maps 2026-12-31)"
+      }
+    ]
+  },
+  "upal-upakuley": {
+    "name": "Upal-Upakuley",
+    "photos": [
+      {
+        "file": "upal-upakuley-browserhunt-1.jpg",
+        "rank": 1,
+        "source": "whole property turquoise building (browser hunt Google Maps 2026-12-31)"
+      },
+      {
+        "file": "upal-upakuley-browserhunt-2.jpg",
+        "rank": 2,
+        "source": "grounds/garden path (browser hunt Google Maps 2026-12-31)"
+      }
+    ]
+  },
+  "suraj-kiran-kamarhati-municipality-holiday-home": {
+    "name": "Suraj Kiran (Kamarhati Municipality holiday home)",
+    "photos": [
+      {
+        "file": "suraj-kiran-browserhunt-1.jpg",
+        "rank": 1,
+        "source": "entrance sign Suraj Kiran (browser hunt Google Maps 2026-12-31)"
+      },
+      {
+        "file": "suraj-kiran-browserhunt-2.jpg",
+        "rank": 3,
+        "source": "room (browser hunt Google Maps 2026-12-31)"
+      }
+    ]
+  },
+  "indralok-kamarhati-municipality-holiday-home": {
+    "name": "Indralok (Kamarhati Municipality holiday home)",
+    "photos": [
+      {
+        "file": "indralok-browserhunt-1.jpg",
+        "rank": 1,
+        "source": "whole property, Indrolok sign (browser hunt Google Maps 2026-12-31)"
+      }
+    ]
+  },
+  "asantulya-house": {
+    "name": "Asantulya House",
+    "photos": [
+      {
+        "file": "asantulya-house-browserhunt-1.jpg",
+        "rank": 1,
+        "source": "whole property, WB Labour Welfare Board Darjeeling Holiday Home sign (browser hunt Google Maps 2026-12-31)"
+      },
+      {
+        "file": "asantulya-house-browserhunt-2.jpg",
+        "rank": 3,
+        "source": "room (browser hunt Google Maps 2026-12-31)"
+      }
+    ]
+  },
+  "baishakhi-guest-house": {
+    "name": "Baishakhi Guest House",
+    "photos": [
+      {
+        "file": "baishakhi-dighahunt-1.jpg",
+        "rank": 1,
+        "source": "whole property, sign (Digha browser hunt Google Maps 2026-12-31)"
+      },
+      {
+        "file": "baishakhi-dighahunt-2.jpg",
+        "rank": 2,
+        "source": "aerial grounds (Digha browser hunt Google Maps 2026-12-31)"
+      }
+    ]
+  },
+  "sayantani": {
+    "name": "Sayantani",
+    "photos": [
+      {
+        "file": "sayantani-dighahunt-1.jpg",
+        "rank": 1,
+        "source": "whole property (Digha browser hunt Google Maps 2026-12-31)"
+      },
+      {
+        "file": "sayantani-dighahunt-2.jpg",
+        "rank": 3,
+        "source": "room (Digha browser hunt Google Maps 2026-12-31)"
+      }
+    ]
+  },
+  "ispat-samabay-bhavan": {
+    "name": "Ispat Samabay Bhavan",
+    "photos": [
+      {
+        "file": "ispat-samabay-dighahunt-1.jpg",
+        "rank": 1,
+        "source": "whole property, sign (Digha browser hunt Google Maps 2026-12-31)"
+      },
+      {
+        "file": "ispat-samabay-dighahunt-2.jpg",
+        "rank": 2,
+        "source": "grounds/wall (Digha browser hunt Google Maps 2026-12-31)"
+      }
+    ]
+  },
+  "jaldapara-youth-hostel": {
+    "name": "Jaldapara Youth Hostel",
+    "photos": [
+      {
+        "file": "jaldapara-youth-hostel.jpg",
+        "rank": 1,
+        "source": "google-maps"
+      },
+      {
+        "file": "jaldapara-youth-hostel-2.jpg",
+        "rank": 2,
+        "source": "google-maps"
+      },
+      {
+        "file": "jaldapara-youth-hostel-3.jpg",
+        "rank": 2,
+        "source": "google-maps"
+      }
+    ]
+  },
+  "susunia-youth-hostel": {
+    "name": "Susunia Youth Hostel",
+    "photos": [
+      {
+        "file": "susunia-youth-hostel.jpg",
+        "rank": 1,
+        "source": "google-maps"
+      },
+      {
+        "file": "susunia-youth-hostel-2.jpg",
+        "rank": 2,
+        "source": "google-maps"
+      },
+      {
+        "file": "susunia-youth-hostel-3.jpg",
+        "rank": 2,
+        "source": "google-maps"
+      }
+    ]
+  },
+  "asansol-youth-hostel": {
+    "name": "Asansol Youth Hostel",
+    "photos": [
+      {
+        "file": "asansol-youth-hostel.jpg",
+        "rank": 1,
+        "source": "google-maps"
+      },
+      {
+        "file": "asansol-youth-hostel-2.jpg",
+        "rank": 2,
+        "source": "google-maps"
+      }
+    ]
+  },
+  "durgapur-youth-hostel": {
+    "name": "Durgapur Youth Hostel",
+    "photos": [
+      {
+        "file": "durgapur-youth-hostel.jpg",
+        "rank": 1,
+        "source": "google-maps"
+      }
+    ]
+  },
+  "kazi-najrul-yuba-abas-churulia": {
+    "name": "Kazi Najrul Yuba Abas (Churulia)",
+    "photos": [
+      {
+        "file": "kazi-najrul-yuba-abas-churulia.jpg",
+        "rank": 1,
+        "source": "google-maps"
+      }
+    ]
+  },
+  "maithon-youth-hostel": {
+    "name": "Maithon Youth Hostel",
+    "photos": [
+      {
+        "file": "maithon-youth-hostel.jpg",
+        "rank": 1,
+        "source": "google-maps"
+      },
+      {
+        "file": "maithon-youth-hostel-2.jpg",
+        "rank": 2,
+        "source": "google-maps"
+      },
+      {
+        "file": "maithon-youth-hostel-3.jpg",
+        "rank": 2,
+        "source": "google-maps"
+      }
+    ]
+  },
+  "rangamati-youth-hostel": {
+    "name": "Rangamati Youth Hostel",
+    "photos": [
+      {
+        "file": "rangamati-youth-hostel.jpg",
+        "rank": 1,
+        "source": "google-maps"
+      }
+    ]
+  },
+  "ayodhya-pahar-youth-hostel": {
+    "name": "Ayodhya Pahar Youth Hostel",
+    "photos": [
+      {
+        "file": "ayodhya-pahar-youth-hostel.jpg",
+        "rank": 1,
+        "source": "google-maps"
+      },
+      {
+        "file": "ayodhya-pahar-youth-hostel-2.jpg",
+        "rank": 2,
+        "source": "google-maps"
+      },
+      {
+        "file": "ayodhya-pahar-youth-hostel-3.jpg",
+        "rank": 2,
+        "source": "google-maps"
+      }
+    ]
+  },
+  "bhutanghat-youth-hostel": {
+    "name": "Bhutanghat Youth Hostel",
+    "photos": [
+      {
+        "file": "bhutanghat-youth-hostel.jpg",
+        "rank": 1,
+        "source": "https://cdn.top-rated.online/places/ChIJS8d9WShp4jkRqcWtt8qsSus/555966bb773340c322cb09def51fc0af6a984ab7b88dce6a70bc1696a7b7dd15-r1-480w.webp"
+      }
+    ]
+  },
+  "bishnupur-youth-hostel": {
+    "name": "Bishnupur Youth Hostel",
+    "photos": [
+      {
+        "file": "bishnupur-youth-hostel.jpg",
+        "rank": 1,
+        "source": "https://s3.nepalihostels.com/hostels/uploads/hostels/814/images/61c8bc146ea0497ea14c2006b474ec4c_original.jpg"
+      }
+    ]
+  },
+  "mukutmonipur-youth-hostel": {
+    "name": "Mukutmonipur Youth Hostel",
+    "photos": [
+      {
+        "file": "mukutmonipur-youth-hostel.jpg",
+        "rank": 1,
+        "source": "https://content.jdmagicbox.com/comp/bankura/l6/9999p3242.3242.170922130557.n2l6/catalogue/mukutmanipur-youth-hostel-mukutmanipur-bankura-hostel-for-students-xEXcvuO2dY.jpg"
+      }
+    ]
+  },
+  "ramkinkar-youth-hostel": {
+    "name": "Ramkinkar Youth Hostel",
+    "photos": [
+      {
+        "file": "ramkinkar-youth-hostel.jpg",
+        "rank": 1,
+        "source": "https://lh5.googleusercontent.com/p/AF1QipMYWGjsH49fvh-FmLkUkBFl1u0f_y1i-T7kUFYd=w1080-k-no"
+      }
+    ]
+  },
+  "massanjore-youth-hostel": {
+    "name": "Massanjore Youth Hostel",
+    "photos": [
+      {
+        "file": "massanjore-youth-hostel.jpg",
+        "rank": 1,
+        "source": "https://content.jdmagicbox.com/comp/dumka/m5/9999p6434.6434.171128104857.a3m5/catalogue/masanjore-youth-hostel-dumka-guest-house-15y9jd8t4l.jpg"
+      }
+    ]
+  },
+  "howrah-youth-hostel": {
+    "name": "Howrah Youth Hostel",
+    "photos": [
+      {
+        "file": "howrah-youth-hostel.jpg",
+        "rank": 1,
+        "source": "https://content.jdmagicbox.com/comp/howrah/v6/9999pxx33.xx33.170627130157.l1v6/catalogue/youth-hostel-kadamtala-howrah-hostels-E7NKZpAyuo.jpg?w=3840&q=75"
+      }
+    ]
+  },
+  "jadavpur-kishore-bharati-youth-hostel": {
+    "name": "Jadavpur Kishore Bharati Youth Hostel",
+    "photos": [
+      {
+        "file": "jadavpur-kishore-bharati-youth-hostel.jpg",
+        "rank": 1,
+        "source": "https://images.jdmagicbox.com/v2/comp/kolkata/y4/033pxx33.xx33.230610130839.y2y4/catalogue/kishore-bharati-youth-hostel-santoshpur-kolkata-hostel-for-students-tliu78f4rk.jpg"
+      }
+    ]
+  },
+  "malda-youth-hostel": {
+    "name": "Malda Youth Hostel",
+    "photos": [
+      {
+        "file": "malda-youth-hostel.jpg",
+        "rank": 1,
+        "source": "https://content.jdmagicbox.com/v2/comp/malda/e2/9999p3512.3512.200925205031.f9e2/catalogue/malda-youth-hostel-mokdumpur-malda-hostels-cQrpmvcKX9-250.jpg"
+      }
+    ]
+  },
+  "lalbagh-youth-hostel": {
+    "name": "Lalbagh Youth Hostel",
+    "photos": [
+      {
+        "file": "lalbagh-youth-hostel.jpg",
+        "rank": 1,
+        "source": "https://content.jdmagicbox.com/v2/comp/murshidabad/h7/9999p3482.3482.181113212711.v7h7/catalogue/youth-hostel-lalbagh-murshidabad-hostel-for-students-16hzgrvlec.jpg"
+      }
+    ]
+  },
+  "mayapur-youth-hostel": {
+    "name": "Mayapur Youth Hostel",
+    "photos": [
+      {
+        "file": "mayapur-youth-hostel.jpg",
+        "rank": 3,
+        "source": "https://content.jdmagicbox.com/v2/comp/nadia/w4/9999p3472.3472.230625160650.q7w4/catalogue/mayapur-youth-hostel-nadia-lodging-services-zeSOcdwtiN-250.jpg"
+      }
+    ]
+  },
+  "digha-youth-hostel": {
+    "name": "Digha Youth Hostel",
+    "photos": [
+      {
+        "file": "digha-youth-hostel.jpg",
+        "rank": 1,
+        "source": "https://content.jdmagicbox.com/v2/comp/digha/l2/9999p3220.3220.171231110841.e9l2/catalogue/youth-hostel-yuba-abash-digha-hotels-swwgagwjkv-250.jpg"
+      }
+    ]
+  },
+  "haldia-youth-hostel": {
+    "name": "Haldia Youth Hostel",
+    "photos": [
+      {
+        "file": "haldia-youth-hostel.jpg",
+        "rank": 1,
+        "source": "https://og.refrens.com/img/674ffa5bf384ee01069ab546/676fa30405986f01edcdc74a/ref1735369487989.jpg?fq=eyJ3Ijo2MDAsImgiOjYwMCwiYnVja2V0IjoicmVmcmVucy5pbWFnZXMiLCJfX3YiOjIsImUiOiJqcGcifQ%3D%3D"
+      }
+    ]
+  },
+  "joychandi-pahar-youth-hostel": {
+    "name": "Joychandi Pahar Youth Hostel",
+    "photos": [
+      {
+        "file": "joychandi-pahar-youth-hostel.jpg",
+        "rank": 1,
+        "source": "http://www.sangbadpratidin.in/wp-content/uploads/2016/11/Untitled-1.jpg"
+      }
+    ]
+  },
+  "kanchanjangha-youth-hostel": {
+    "name": "Kanchanjangha Youth Hostel",
+    "photos": [
+      {
+        "file": "kanchanjangha-youth-hostel.jpg",
+        "rank": 1,
+        "source": "https://content.jdmagicbox.com/v2/comp/siliguri/z4/9999px353.x353.220314230519.n6z4/catalogue/kanchanjungha-youth-hostel-hakimpara-siliguri-hostel-for-students-GJjLvm3gBQ-250.jpg"
+      }
+    ]
+  },
+  "karnajora-youth-hostel": {
+    "name": "Karnajora Youth Hostel",
+    "photos": [
+      {
+        "file": "karnajora-youth-hostel.jpg",
+        "rank": 1,
+        "source": "https://cdn.top-rated.online/places/ChIJm9YzM6Er5TkR_IvKxiVYHno/300457c9a76acdf7d23b90d677d1b3db2e4726843b2e66c418e1c9601adb8eb3.webp"
+      }
+    ]
+  },
+  "apanjan": {
+    "name": "Apanjan",
+    "photos": [
+      {
+        "file": "apanjan.jpg",
+        "rank": 1,
+        "source": "https://content.jdmagicbox.com/v2/comp/digha/t1/9999p3220.3220.200323213552.t8t1/catalogue/chowdhury-lodge-digha-new-township-digha-hotels-wvi4yj7xei-250.jpg"
+      }
+    ]
+  },
+  "canara-guest-house": {
+    "name": "Canara Guest House",
+    "photos": [
+      {
+        "file": "canara-guest-house.jpg",
+        "rank": 1,
+        "source": "https://digha.hotels.capital/img-folder/images/700x500w/16024/1602431/1602431761.JPEG"
+      }
+    ]
+  },
+  "iacs-guest-house": {
+    "name": "IACS Guest House",
+    "photos": [
+      {
+        "file": "iacs-guest-house.jpg",
+        "rank": 3,
+        "source": "https://images.oyoroomscdn.com/uploads/hotel_image/47495/large/543f18fb0f9076d4.jpg"
+      }
+    ]
+  },
+  "n-2-sector-holiday-unit": {
+    "name": "N-2 Sector Holiday Unit",
+    "photos": [
+      {
+        "file": "n-2-sector-holiday-unit.jpg",
+        "rank": 1,
+        "source": "https://images.jdmagicbox.com/comp/midnapore/i4/9999p3220.3220.170617121155.e7i4/catalogue/hotel-sagarbela-digha-new-township-midnapore-hotels-rs-1001-to-rs-2000--8404352hm9.jpg"
+      }
+    ]
+  },
+  "tea-board-guest-house": {
+    "name": "Tea Board Guest House",
+    "photos": [
+      {
+        "file": "tea-board-guest-house.jpg",
+        "rank": 1,
+        "source": "https://lh5.googleusercontent.com/p/AF1QipPYETrcleromIenTPaLZ9VG4Up4Gta9F8n04Pxl=w1080-k-no"
+      }
+    ]
+  },
+  "uco-recreation-holiday-home": {
+    "name": "UCO Recreation Holiday Home",
+    "photos": [
+      {
+        "file": "uco-recreation-holiday-home.jpg",
+        "rank": 1,
+        "source": "https://lh5.googleusercontent.com/p/AF1QipPYETrcleromIenTPaLZ9VG4Up4Gta9F8n04Pxl=w1080-k-no"
+      }
+    ]
+  },
+  "uco-holiday-home-picnic-spot": {
+    "name": "UCO Holiday Home (Picnic Spot)",
+    "photos": [
+      {
+        "file": "uco-holiday-home-picnic-spot.jpg",
+        "rank": 1,
+        "source": "https://content.jdmagicbox.com/comp/digha/s5/9999p3220.3220.180701004241.f6s5/catalogue/hotel-tulika-digha-hotels-9ugfb3pb3c.jpg?w=3840&q=75"
+      }
+    ]
+  },
+  "union-retirees-holiday-home": {
+    "name": "Union Retirees Holiday Home",
+    "photos": [
+      {
+        "file": "union-retirees-holiday-home.jpg",
+        "rank": 1,
+        "source": "https://images.jdmagicbox.com/comp/midnapore/i4/9999p3220.3220.170617121155.e7i4/catalogue/hotel-sagarbela-digha-new-township-midnapore-hotels-rs-1001-to-rs-2000--8404352hm9.jpg"
+      }
+    ]
+  },
+  "gajoldoba-youth-hostel": {
+    "name": "Gajoldoba Youth Hostel",
+    "photos": [
+      {
+        "file": "gajoldoba-youth-hostel.jpg",
+        "rank": 1,
+        "source": "v136 hunt: FB Rama Basak whole hostel canteen sign"
+      }
+    ]
+  },
+  "navaprajanma-state-youth-hostel": {
+    "name": "Navaprajanma State Youth Hostel",
+    "photos": [
+      {
+        "file": "navaprajanma-state-youth-hostel.jpg",
+        "rank": 3,
+        "source": "v136 hunt: FB Srijana Khati facade signage WELCOME entrance"
+      }
+    ]
+  },
+  "malda-multifacility-centre": {
+    "name": "Malda Multifacility Centre",
+    "photos": [
+      {
+        "file": "malda-multifacility-centre.jpg",
+        "rank": 1,
+        "source": "v136 hunt: FB Asim Akhtar Swami Vivekananda Yuba Abaas signage"
+      }
+    ]
+  },
+  "nabadwip-youth-hostel": {
+    "name": "Nabadwip Youth Hostel",
+    "photos": [
+      {
+        "file": "nabadwip-youth-hostel.jpg",
+        "rank": 1,
+        "source": "v136 hunt: FB Prasanta Singha carousel arch VENUE YOUTH HOSTEL NABADWIP same building"
+      }
+    ]
+  },
+  "balurghat-youth-hostel": {
+    "name": "Balurghat Youth Hostel",
+    "photos": [
+      {
+        "file": "balurghat-youth-hostel.jpg",
+        "rank": 1,
+        "source": "v136 hunt: Google Maps exact listing 4.2/29, Hossenpur, Balurghat 733103; browser-downloaded 3072x4096 roof sign (superior orig replaces 1080x1440 lh5)"
+      }
+    ]
+  },
+  "rathindra-krishna-biram-nilay": {
+    "name": "Rathindra Krishna Biram Nilay",
+    "photos": [
+      {
+        "file": "rathindra-krishna-biram-nilay.jpg",
+        "rank": 1,
+        "source": "v136 hunt: ABTA FB caption names Rathindra Krishna Biram Nilay New Digha; right-edge man cropped"
+      }
+    ]
+  },
+  "navaprajanma-state-youth-hostel-annex": {
+    "name": "Navaprajanma State Youth Hostel Annex",
+    "photos": [
+      {
+        "file": "navaprajanma-state-youth-hostel-annex.jpg",
+        "rank": 2,
+        "source": "v136 hunt: Browser-downloaded 9248x6936 Gate 2 sign NAVAPRAJANMA STATE YOUTH HOSTEL (ANNEX)"
+      }
+    ]
+  },
+  "maa-kankali-guest-house": {
+    "name": "Maa Kankali Guest House",
+    "photos": [
+      {
+        "file": "maa-kankali-guest-house.jpg",
+        "rank": 2,
+        "source": "v136 hunt: Official prdtourism property 55 gallery grounds/children park 960x540, browser-downloaded; primary display"
+      },
+      {
+        "file": "maa-kankali-guest-house-room.jpg",
+        "rank": 3,
+        "source": "v136 hunt: Official prdtourism property 55 gallery room 3264x2448, browser-downloaded"
+      }
+    ]
+  },
+  "bakreswer-youth-hostel": {
+    "name": "Bakreswer Youth Hostel",
+    "photos": [
+      {
+        "file": "bakreswer-youth-hostel.jpg",
+        "rank": 1,
+        "source": "v136 hunt: Google Maps exact Bakreshwar listing 3.7/97, Jhapartala 731104; browser-downloaded 4624x2600 whole hostel signage"
+      }
+    ]
+  },
+  "coochbehar-youth-hostel": {
+    "name": "Coochbehar Youth Hostel",
+    "photos": [
+      {
+        "file": "coochbehar-youth-hostel.jpg",
+        "rank": 1,
+        "source": "v136 hunt: Google Maps exact listing 3.9/22; browser-downloaded 4608x3456 whole blue hostel building"
+      }
+    ]
+  },
+  "dabgram-youth-hostel": {
+    "name": "Dabgram Youth Hostel",
+    "photos": [
+      {
+        "file": "dabgram-youth-hostel.jpg",
+        "rank": 1,
+        "source": "v136 hunt: Google Maps exact listing 3.8/209, Premendra Mitra Street Siliguri; browser-downloaded 4160x3120 Govt WB Dabgram Youth Hostel sign"
+      }
+    ]
+  },
+  "chalsa-youth-hostel": {
+    "name": "Chalsa Youth Hostel",
+    "photos": [
+      {
+        "file": "chalsa-youth-hostel.jpg",
+        "rank": 1,
+        "source": "v136 hunt: Google Maps exact listing 4.3/290; browser-downloaded 3840x2160 whole hostel, supersedes conditional people/car photo"
+      }
+    ]
+  },
+  "sagarika": {
+    "name": "Sagarika",
+    "photos": [
+      {
+        "file": "sagarika.jpg",
+        "rank": 1,
+        "source": "v136 hunt: Justdial Sagarika Guest House-Air India Employees Co-Op, Subrata Sarkar Road Baliapanda Puri gallery 2/2; PDF-embedded original extracted 833x680 whole exterior, Sagarika signage visible, no UI crop needed (download 403 screenshot fallback authorised)"
+      },
+      {
+        "file": "sagarika-signage.jpg",
+        "rank": 2,
+        "source": "v136 hunt: Same Justdial gallery PDF-embedded 1728x2304 facade signage AIR INDIA CO-OP HOLIDAY HOME SAGARIKA, exact property proof, no UI"
+      }
+    ]
+  },
+  "own-building-ubi": {
+    "name": "Own Building (UBI)",
+    "photos": [
+      {
+        "file": "own-building-ubi.jpg",
+        "rank": 1,
+        "source": "v136 hunt: Browser-downloaded 3000x4000 UBI Employees Co-operative Credit Society Holiday Home signage, Old Digha Purba Medinipur, whole blue building; treg exact UBI EMPLOYEE'S CR. COP. SOCIETY HOLIDAY HOME Gobindabasan corroborates"
+      }
+    ]
+  },
+  "postal-niwas": {
+    "name": "Postal Niwas",
+    "photos": [
+      {
+        "file": "postal-niwas.jpg",
+        "rank": 1,
+        "source": "v136 hunt: Browser-downloaded 4608x3456 signage POSTAL HOLIDAY HOME PURI, Ramakrishna Mission Road"
+      }
+    ]
+  },
+  "excise-nivas": {
+    "name": "Excise Nivas",
+    "photos": [
+      {
+        "file": "excise-nivas.jpg",
+        "rank": 1,
+        "source": "v136 hunt: Browser-downloaded 4160x3120 CENTRAL EXCISE & CUSTOM HOLIDAY HOME signage, Marine Drive Puri, whole building; treg exact Central Excise & Customs Holiday Home Marine Drive corroborates"
+      }
+    ]
+  }
+}
