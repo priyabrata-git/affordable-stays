@@ -1,0 +1,29 @@
+{
+  "name": "Offbeat stays for offbeat travellers",
+  "short_name": "Offbeat stays",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F5F8",
+  "theme_color": "#F5F5F8",
+  "icons": [
+    {
+      "src": "/stays-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/stays-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "description": "Govt-owned stays in West Bengal — youth hostels, forest lodges, fisheries, PWD and municipal guest houses, from ₹150. Offbeat stays across India.",
+  "lang": "en",
+  "categories": [
+    "travel",
+    "lifestyle"
+  ],
+  "id": "/",
+  "scope": "/"
+}
